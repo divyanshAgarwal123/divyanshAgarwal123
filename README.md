@@ -1,15 +1,79 @@
-# 💫 About Me:
-🚀 About Me<br><br>Hey there! I’m an AI & Robotics enthusiast with a passion for building innovative tech solutions. I thrive on solving real-world problems using AI, automation, and cybersecurity.<br><br>“Jack of all trades, master of none—but better than a master of one.” I love exploring multiple fields and combining them to create something unique.<br><br>🔧 What I’m Working On<br><br>🔹 Cross-Platform File Sharing Server – A personal storage system accessible from anywhere via a browser.<br>🔹 AI-Driven Drone – Developing a quadcopter controlled by hand gestures using ML & OpenCV.<br>🔹 Custom AI Models – Exploring machine learning applications for real-world use cases.<br>🔹 Emergency Alert System – A local network-based device that instantly connects users to emergency services.<br>🔹 Cybersecurity & Ethical Hacking – Delving into penetration testing and security research.<br><br>Always building, always learning. Let’s connect and innovate together! 🚀
+<div align="center">
 
+<img src="assets/hero.svg" alt="Divyansh Agarwal — AI systems, security, and creative engineering. Animated signal diagram." width="100%" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=divyanshAgarwal123&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=divyanshAgarwal123&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshAgarwal123&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Engineer by training. Builder by habit.
+
+I study **Computer Science (AI & ML)** at **Symbiosis Institute of Technology, Pune** and build at the intersection of **agent systems, security, developer tools, and interactive experiences**.
+
+[Explore the work](#selected-work) · [How I build](#how-i-build) · [Connect](#connect)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=divyanshAgarwal123&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## The short version
+
+I like projects where a useful idea meets a hard boundary: a model needs evidence, an agent needs permission, or a deployment pipeline needs a reason for its recommendation. My work spans local security experiments, governed agent actions, CI tooling, and visual web experiences.
+
+```text
+curiosity  →  prototype  →  test the failure mode  →  make the evidence readable  →  iterate
+```
+
+- **Now:** Campus Lead, OpenAI Student Collective at SIT Pune; building peer workshops and hands-on AI sessions.
+- **Previously:** Software Development Engineer Intern at SMCS; freelance web developer for FIVE R.
+- **Based in:** Pune, India · B.Tech in Computer Science (AI & ML), 2024–2028.
+
+## Selected work
+
+<img src="assets/work.svg" alt="Animated project map: MUTE observes isolation boundaries, Railgate constrains agent checkout, and EcoCI improves CI workflows." width="100%" />
+
+### 01 / [MUTE — Multi-Run Unintended Transfer Evaluator](https://github.com/divyanshAgarwal123/mute)
+
+**Python · security testing · evidence design**
+
+Models shared mutable resources between two runs, then tests predicted transfer paths with isolated writer and reader processes. The repository includes negative controls, 32-trial archived evidence, integrity checks, structured JSON, and a standalone visual report. It is a **local synthetic prototype**; its observations do not claim a live-service vulnerability.
+
+### 02 / [Railgate — governed agentic checkout](https://github.com/divyanshAgarwal123/railgate)
+
+**TypeScript · MCP · SQLite · Razorpay test mode**
+
+Puts a deterministic policy layer between an AI agent and checkout. Atomic spend reservations, single-use human approval, a server-owned catalog, and an audit ledger keep purchases bounded and explainable. The repo includes automated tests and a test-mode provider flow.
+
+### 03 / [EcoCI — CI/CD optimization suite](https://github.com/divyanshAgarwal123/ecoci)
+
+**Python · GitLab/GitHub workflows · developer tooling**
+
+Analyzes pipeline configuration and run signals across security, flaky tests, delivery metrics, runner cost, and estimated carbon impact. It can produce fix recommendations and optimized workflow candidates through a CLI, automation, and editor surfaces.
+
+<details>
+<summary><strong>More of the build log</strong></summary>
+<br />
+
+- **FIVE R:** Designed and built a cinematic product website for a sustainable-materials brand using Next.js, TypeScript, React Three Fiber, Three.js, GSAP, and Blender.
+- **SMCS operations platform:** Expanded a bill-of-materials tracker into a four-division internal tool with React, Node.js/Express, SQLite, authentication, and spreadsheet import/export.
+- **[ClaimTrail](https://github.com/divyanshAgarwal123/claimtrail):** A local review workbench that places an agent's completion claims beside recorded actions and artifact checks. Its demo data is synthetic.
+
+</details>
+
+## How I build
+
+| Layer | Tools I use | What I care about |
+| :--- | :--- | :--- |
+| **Languages** | Python, TypeScript, JavaScript, C, C++ | Clear interfaces and reproducible runs |
+| **Product** | React, Next.js, Node.js/Express, Three.js, GSAP | Interfaces that make complex systems legible |
+| **AI & data** | scikit-learn, TensorFlow Lite, OpenCV, YOLO, MCP | Useful models with explicit limits |
+| **Systems** | SQLite, MongoDB, MySQL, GitLab CI/CD, GitHub Actions | Audit trails, tests, and controlled automation |
+| **Physical & visual** | Arduino, ROS, Blender, Unity AR | Prototypes you can see and interact with |
+
+## Outside the code editor
+
+At SIT Pune, I help run the **OpenAI Student Collective** as a campus lead, organizing hands-on learning around AI tools and projects. Before university, I led an Atal Tinkering Lab and mentored more than 100 students through electronics and robotics prototypes. I also received the **INSPIRE-MANAK Award** for a towing alert prototype and placed third at **2 Fast 2 Hack** with a team emergency-assistance app.
+
+## Connect
+
+If a project here sparked a conversation, reach me on [LinkedIn](https://www.linkedin.com/in/divyansh-agarwal-875095345/) or [email](mailto:divyansh104agarwal@gmail.com). Browse the [repositories](https://github.com/divyanshAgarwal123?tab=repositories) for code and project-specific setup notes.
+
+<div align="center">
+  <sub>Build it. Test the boundary. Show the evidence.</sub>
+</div>
