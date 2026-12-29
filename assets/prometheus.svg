@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="147" viewBox="0 0 1000 147" role="img">
+  <title>Prometheus #20470. A focused graph line doubles from 1.5 to 3 pixels.</title>
+  <desc>Illustration with sample curves. When a pointer reaches the line, it becomes thicker. When focus moves away, it returns to its original width.</desc>
+  <style>
+    .focusLine{stroke-width:7}
+    @media (prefers-reduced-motion:no-preference) {
+      .focusLine{animation:seriesWidth 9s ease-in-out infinite}
+      .graphPointer{animation:focusMove 9s ease-in-out infinite}
+      .graphGuide{animation:showGuide 9s ease-in-out infinite}
+      @keyframes seriesWidth{0%,18%,80%,100%{stroke-width:3.5}24%,74%{stroke-width:7}}
+      @keyframes focusMove{0%,8%,86%,100%{transform:translate(77px,60px)}20%,76%{transform:translate(0,0)}}
+      @keyframes showGuide{0%,18%,80%,100%{opacity:0}24%,74%{opacity:1}}
+    }
+  </style>
+  <defs>
+    <pattern id="chartGrid" patternUnits="userSpaceOnUse" width="38" height="29">
+      <path d="M0 29V0H38" fill="none" stroke="#057ec1" stroke-width="1.5" opacity=".5"/>
+    </pattern>
+    <pattern id="prDots" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(30)">
+      <circle cx="2" cy="2" r="1.2" fill="#a7dcee"/>
+    </pattern>
+  </defs>
+  <path fill="#a7dcee" d="M0 0H1000V147H0Z"/>
+  <path fill="url(#chartGrid)" d="M373 0H1000V147H373Z"/>
+  <g fill="none" stroke="#121c30" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M360 30L440 77L493 81L520 66L558 85L606 55L635 36L677 71L709 53L759 90L801 70L837 111L875 86L916 62L952 71L1000 33"/>
+    <path d="M360 111L430 107L471 68L506 88L554 38L597 74L637 91L681 80L730 92L782 45L831 54L865 42L889 70L931 102L1000 91" stroke="#0a5e83"/>
+    <path class="focusLine" stroke="#bf254a" d="M362 100L461 46L505 53L548 108L587 90L643 110L685 52L714 63L759 27L807 59L839 52L877 74L928 24L979 59L1000 50"/>
+  </g>
+  <g class="graphGuide">
+    <path stroke="#141211" stroke-dasharray="5 5" stroke-width="2" d="M759 0V147"/>
+    <circle cx="759" cy="27" r="8" fill="#a7dcee" stroke="#bf254a" stroke-width="5"/>
+  </g>
+  <g class="graphPointer">
+    <path transform="translate(762 31) rotate(-11)" stroke="#fff4dd" stroke-width="3" fill="#121c30" d="M0 0V41L10 31L17 48L26 44L19 28H33Z"/>
+  </g>
+  <path fill="#121c30" d="M0 0H432L393 147H0Z"/>
+  <path fill="url(#prDots)" opacity=".32" d="M320 147L416 0H432L393 147Z"/>
+  <path stroke="#ffdc65" stroke-width="5" d="M437 0L398 147"/>
+  <text x="27" y="41" fill="#ffdc65" font-family="Menlo,monospace" font-weight="bold" font-size="23" letter-spacing="2">MERGED / #20470</text>
+  <text transform="translate(25 111) skewX(-9)" font-family="Impact,Arial Black,Arial,sans-serif" font-weight="900" fill="#fffdf1" font-size="63" textLength="346" lengthAdjust="spacingAndGlyphs">PROMETHEUS</text>
+  <rect x="1.5" y="1.5" width="997" height="144" stroke="#121c30" fill="none" stroke-width="3"/>
+</svg>

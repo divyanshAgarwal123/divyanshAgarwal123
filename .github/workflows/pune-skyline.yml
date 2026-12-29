@@ -1,0 +1,36 @@
+name: Refresh public commits and Pune skyline
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: pune-skyline
+  cancel-in-progress: false
+jobs:
+  draw:
+    if: github.repository == 'divyanshAgarwal123/divyanshAgarwal123' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Test commit and merge updates in a temporary directory
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 -B source/test_refresh.py
+      - name: Collect public activity and check artwork
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B source/sync.py
+      - name: Publish only changed data and graphics
+        run: |
+          git add -- README.md SKYLINE.md COMMITS.md source/merges.tsv source/commits.json assets/scene.json assets/{cover,railgate,mute,claimtrail}.svg
+          if git diff --cached --quiet; then
+            echo 'The public commit list and skyline are up to date.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public activity in the Pune skyline'
+          git push
+          echo 'Published updated public activity and verified the artwork.' >> "$GITHUB_STEP_SUMMARY"

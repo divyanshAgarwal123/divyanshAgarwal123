@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160">
+    <title>RAILGATE</title><defs>
+    <pattern id="railgate-dots" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(30)">
+    <circle cx="2" cy="2" r="1.05" fill="#121c30"/></pattern>
+    <pattern id="railgate-shade" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(33)">
+    <path stroke="#121c30" stroke-width="1.6" d="M0 0V5"/></pattern>
+    </defs>
+    <style>@media (prefers-reduced-motion:no-preference){.crossing{animation:gate 11s ease-in-out infinite}@keyframes gate{0%,23%,82%,100%{transform:rotate(0deg)}42%,65%{transform:rotate(46deg)}}.brake{animation:signal 11s ease infinite}@keyframes signal{0%,23%,82%,100%{fill:#ff1552}42%,65%{fill:#272544}}}</style>
+    <rect width="320" height="160" fill="#e75669"/>
+    <path d="M0 5L215 70L0 28ZM0 62L246 78L0 115ZM0 153L243 95L44 160ZM64 0L238 82L125 0ZM155 160L228 92L201 160Z" fill="#121c30" opacity=".09"/>
+    <rect width="320" height="160" fill="url(#railgate-dots)" opacity=".28"/>
+    <circle cx="234" cy="92" r="78" fill="#ffdc65"/>
+    <circle cx="234" cy="92" r="78" fill="url(#railgate-dots)" opacity=".15"/>
+    <g stroke="#121c30" fill="#121c30">
+        <path d="M112 161L275 98L176 161M206 160L277 98L230 161"/>
+        <path stroke-width="5" d="M294 16V140M282 45H324M274 101Q275 84 320 79" fill="none"/>
+        <path stroke-width="1" d="M177 30Q270 68 294 21M275 47Q299 62 329 36" fill="none"/>
+        <path d="M252 160V93H277V160"/><path fill="#fffcef" d="M255 160v-46h4v46"/>
+        <rect x="255" y="51" width="19" height="53" rx="9"/>
+        <circle class="brake" fill="#e75669" cx="264" cy="63" r="6"/>
+        <circle fill="#272544" cx="264" cy="78" r="6"/>
+        <g transform="translate(260 105)"><g class="crossing"><path d="M0 -7H-119L-119 3H0Z" stroke-width="4" fill="#fffcef"/>
+        <path fill="#121c30" d="M0 -6l-7 8h-13l7-8Zm-28 0l-7 8h-13l7-8Zm-28 0l-7 8h-13l7-8Zm-28 0l-7 8h-13l7-8Z"/></g></g>
+        <circle cx="264" cy="103" r="9" fill="#fffcef" stroke-width="4"/>
+        </g>
+    <path d="M0 0H74L63 32H0Z" fill="#121c30"/>
+    <text x="12" y="23" font-family="Menlo,monospace" letter-spacing="3" font-weight="bold" font-size="21" fill="#fffcef">02</text>
+    <g transform="translate(12 97) rotate(-3) skewX(-7) scale(.82 1)" font-family="Impact,Arial Black,Arial,sans-serif" font-size="47" font-weight="900" letter-spacing="-.7" stroke-linejoin="round">
+    <text y="5" textLength="190" lengthAdjust="spacingAndGlyphs" stroke="#121c30" stroke-width="7" fill="#121c30">RAILGATE</text>
+    <text textLength="190" lengthAdjust="spacingAndGlyphs" stroke="#121c30" stroke-width="6" fill="#121c30">RAILGATE</text>
+    <text textLength="190" lengthAdjust="spacingAndGlyphs" fill="#fffcef">RAILGATE</text></g>
+    <rect x="1.5" y="1.5" width="317" height="157" stroke="#121c30" fill="none" stroke-width="3"/></svg>

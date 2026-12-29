@@ -1,0 +1,74 @@
+[
+  {
+    "sha": "70014c9a5e4b9fecb8c017dadfeffd5ebb0220a2",
+    "repo": "divyanshAgarwal123/claimtrail-standalone",
+    "subject": "Preserve review annotations during concurrent saves",
+    "date": "2026-12-28T09:03:46.000+05:30"
+  },
+  {
+    "sha": "b7810d97f0aaa2ade0520491680a42dbb3ef5145",
+    "repo": "divyanshAgarwal123/market-alert-engine",
+    "subject": "Recover stalled inspection polls and stop hidden requests",
+    "date": "2026-12-28T09:02:28.000+05:30"
+  },
+  {
+    "sha": "29169bf131427dbf935759bf067d8b1ee97747fc",
+    "repo": "divyanshAgarwal123/claimtrail-standalone",
+    "subject": "Reject duplicate session identifiers during review import",
+    "date": "2026-12-28T08:59:58.000+05:30"
+  },
+  {
+    "sha": "79dc738ff24dfa1b3e0de094a3594b899eafd0f2",
+    "repo": "divyanshAgarwal123/claimtrail-standalone",
+    "subject": "Normalize review evidence timestamps to UTC",
+    "date": "2026-12-28T01:22:30.000+05:30"
+  },
+  {
+    "sha": "5d5aacede784a9a12e81903ea26966a474ab85e0",
+    "repo": "divyanshAgarwal123/market-alert-engine",
+    "subject": "fix(backtest): cancel requests when closing results",
+    "date": "2026-12-28T01:13:27.000+05:30"
+  },
+  {
+    "sha": "074f2e1f9454f04661b9447dfb7bd46de3097c3c",
+    "repo": "divyanshAgarwal123/market-alert-engine",
+    "subject": "fix(news): keep polling when another symbol stalls",
+    "date": "2026-12-27T20:06:57.000+05:30"
+  },
+  {
+    "sha": "d615720975a92171ca06c46f7d4fd986f190c0c3",
+    "repo": "divyanshAgarwal123/market-alert-engine",
+    "subject": "fix(news): decode publication IDs before deduplicating alerts",
+    "date": "2026-12-27T19:42:06.000+05:30"
+  },
+  {
+    "sha": "1a378949baeed6115678fed90341c74a9cc46021",
+    "repo": "divyanshAgarwal123/market-alert-engine",
+    "subject": "fix(backtest): skip data requests for symbols without daily bars",
+    "date": "2026-12-27T19:29:12.000+05:30"
+  },
+  {
+    "sha": "a5d6f928657fa9373d1d17c0791aad284aeae739",
+    "repo": "divyanshAgarwal123/market-alert-engine",
+    "subject": "fix(alerts): retry warmup when history has no closed bars",
+    "date": "2026-12-27T19:21:27.000+05:30"
+  },
+  {
+    "sha": "8427579b80359a2c5b1fe0e0bde04116ba2afdcf",
+    "repo": "Karan-Raj-KR/crewai-recipes",
+    "subject": "docs(integrations): add nightly recipe workflow example",
+    "date": "2026-12-25T23:24:01.000+05:30"
+  },
+  {
+    "sha": "7ed53a7e37b7d7e7215780f01b88a5160c75b7f6",
+    "repo": "Karan-Raj-KR/crewai-recipes",
+    "subject": "fix(playground): make recipe selection and output usable on mobile",
+    "date": "2026-12-25T22:01:19.000+05:30"
+  },
+  {
+    "sha": "4f2d44e1d9d366e0a32e105edce23843d3793646",
+    "repo": "divyanshAgarwal123/market-alert-engine",
+    "subject": "Bound workspace polling so hung requests can recover",
+    "date": "2026-12-23T00:00:43.000+05:30"
+  }
+]

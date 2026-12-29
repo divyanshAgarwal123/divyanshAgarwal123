@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160">
+    <title>MUTE</title><defs>
+    <pattern id="mute-dots" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(30)">
+    <circle cx="2" cy="2" r="1.05" fill="#121c30"/></pattern>
+    <pattern id="mute-shade" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(33)">
+    <path stroke="#121c30" stroke-width="1.6" d="M0 0V5"/></pattern>
+    </defs>
+    <style>@media (prefers-reduced-motion:no-preference){.transmission{animation:transmit 4.6s ease-in-out infinite}@keyframes transmit{0%,100%{opacity:.15}40%,65%{opacity:1}}}</style>
+    <rect width="320" height="160" fill="#459cc3"/>
+    <path d="M0 5L215 70L0 28ZM0 62L246 78L0 115ZM0 153L243 95L44 160ZM64 0L238 82L125 0ZM155 160L228 92L201 160Z" fill="#121c30" opacity=".09"/>
+    <rect width="320" height="160" fill="url(#mute-dots)" opacity=".28"/>
+    <circle cx="254" cy="92" r="78" fill="#ffdc65"/>
+    <circle cx="254" cy="92" r="78" fill="url(#mute-dots)" opacity=".15"/>
+    <g transform="translate(226 141) scale(0.91)" fill="none" stroke="#121c30" stroke-width="2">
+    <path d="M-12 0L-1-104H1L12 0M-9-2L8-18L-6-34L5-47L-4-58L3-69L-2-80L2-89
+    M9-2L-8-18L6-34L-5-47L4-58L-3-69L2-80L-2-89M0-104V-126M-9-95H8M-7-88H8M-8-68H9"/>
+    <path stroke-width="4" d="M-8-102V-86M8-96V-84M-8-77V-62M9-73V-64"/>
+    <circle fill="#e75669" cy="-126" r="3"/></g><g transform="translate(289 142) scale(0.61)" fill="none" stroke="#121c30" stroke-width="2">
+    <path d="M-12 0L-1-104H1L12 0M-9-2L8-18L-6-34L5-47L-4-58L3-69L-2-80L2-89
+    M9-2L-8-18L6-34L-5-47L4-58L-3-69L2-80L-2-89M0-104V-126M-9-95H8M-7-88H8M-8-68H9"/>
+    <path stroke-width="4" d="M-8-102V-86M8-96V-84M-8-77V-62M9-73V-64"/>
+    <circle fill="#e75669" cy="-126" r="3"/></g><g fill="none" stroke="#121c30" stroke-width="3.2">
+             <g class="transmission"><path d="M214 17q-11 10 0 20M238 17q11 10 0 20"/>
+             <path d="M208 10q-19 16 0 33M244 10q19 16 0 33"/></g>
+             <path stroke-width="1.8" d="M226 74Q265 112 289 83M226 80Q255 110 289 92M226 58L182 145M232 78L267 139"/></g>
+             <path fill="url(#mute-shade)" d="M138 146l32-29 18-3 23-15 26 12 57-15 32 3v50Z"/>
+             <path d="M81 160l61-25 36-4 34-17 19 3 18 8 23-7 28-3 25-15v60Z" fill="#121c30"/>
+    <path d="M0 0H74L63 32H0Z" fill="#121c30"/>
+    <text x="12" y="23" font-family="Menlo,monospace" letter-spacing="3" font-weight="bold" font-size="21" fill="#fffcef">01</text>
+    <g transform="translate(12 97) rotate(-3) skewX(-7) scale(.82 1)" font-family="Impact,Arial Black,Arial,sans-serif" font-size="61" font-weight="900" letter-spacing="-.7" stroke-linejoin="round">
+    <text y="5" textLength="157" lengthAdjust="spacingAndGlyphs" stroke="#121c30" stroke-width="7" fill="#121c30">MUTE</text>
+    <text textLength="157" lengthAdjust="spacingAndGlyphs" stroke="#121c30" stroke-width="6" fill="#121c30">MUTE</text>
+    <text textLength="157" lengthAdjust="spacingAndGlyphs" fill="#fffcef">MUTE</text></g>
+    <rect x="1.5" y="1.5" width="317" height="157" stroke="#121c30" fill="none" stroke-width="3"/></svg>

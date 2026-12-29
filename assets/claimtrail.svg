@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160">
+    <title>CLAIMTRAIL</title><defs>
+    <pattern id="claimtrail-dots" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(30)">
+    <circle cx="2" cy="2" r="1.05" fill="#121c30"/></pattern>
+    <pattern id="claimtrail-shade" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(33)">
+    <path stroke="#121c30" stroke-width="1.6" d="M0 0V5"/></pattern>
+    </defs>
+    <style>@media (prefers-reduced-motion:no-preference){.lens{animation:inspect 10s ease-in-out infinite}.reviewline{animation:trace 10s ease-in-out infinite}@keyframes inspect{0%,12%,95%,100%{transform:translate(-8px,-18px)}48%,65%{transform:translate(12px,7px)}}@keyframes trace{0%,12%,95%,100%{transform:translateY(0)}48%,65%{transform:translateY(27px)}}}</style>
+    <rect width="320" height="160" fill="#3ab6a7"/>
+    <path d="M0 5L215 70L0 28ZM0 62L246 78L0 115ZM0 153L243 95L44 160ZM64 0L238 82L125 0ZM155 160L228 92L201 160Z" fill="#121c30" opacity=".09"/>
+    <rect width="320" height="160" fill="url(#claimtrail-dots)" opacity=".28"/>
+    <circle cx="246" cy="92" r="78" fill="#459cc3"/>
+    <circle cx="246" cy="92" r="78" fill="url(#claimtrail-dots)" opacity=".15"/>
+    <g transform="rotate(12 250 90)">
+        <path d="M189 43H293V166H189Z" fill="url(#claimtrail-shade)" stroke="#121c30" stroke-width="4"/>
+        <path d="M198 31H302V166H198Z" fill="#fffcef" stroke="#121c30" stroke-width="4"/>
+        <path d="M205 42H244M205 50H225" stroke="#121c30" stroke-width="4"/>
+        <path d="M210 70H274M210 79H288M210 88H288M210 97H277M210 106H271M210 115H289M210 124H288M210 133H268M210 142H281" stroke="#121c30" stroke-width="2.5"/>
+        <path class="reviewline" stroke="#e75669" stroke-width="5" d="M207 73H285"/></g>
+        <g class="lens"><path d="M266 121L303 162" stroke="#121c30" stroke-width="17"/><path d="M267 119L304 159" stroke="#fffcef" stroke-width="2"/>
+        <circle cx="244" cy="98" r="34" fill="none" stroke="#121c30" stroke-width="9"/><path d="M218 98q1-22 25-26" stroke="#fffcef" stroke-width="4" fill="none"/></g>
+    <path d="M0 0H74L63 32H0Z" fill="#121c30"/>
+    <text x="12" y="23" font-family="Menlo,monospace" letter-spacing="3" font-weight="bold" font-size="21" fill="#fffcef">03</text>
+    <g transform="translate(12 97) rotate(-3) skewX(-7) scale(.82 1)" font-family="Impact,Arial Black,Arial,sans-serif" font-size="40" font-weight="900" letter-spacing="-.7" stroke-linejoin="round">
+    <text y="5" textLength="213" lengthAdjust="spacingAndGlyphs" stroke="#121c30" stroke-width="7" fill="#121c30">CLAIMTRAIL</text>
+    <text textLength="213" lengthAdjust="spacingAndGlyphs" stroke="#121c30" stroke-width="6" fill="#121c30">CLAIMTRAIL</text>
+    <text textLength="213" lengthAdjust="spacingAndGlyphs" fill="#fffcef">CLAIMTRAIL</text></g>
+    <rect x="1.5" y="1.5" width="317" height="157" stroke="#121c30" fill="none" stroke-width="3"/></svg>
