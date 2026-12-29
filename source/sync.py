@@ -3,6 +3,7 @@ import time, json, os, re, subprocess, sys, tempfile, shutil
 from pathlib import Path
 from datetime import date, datetime, timezone, timedelta
 from urllib.parse import urlencode
+from days import public_days, write_days
 ROOT=Path(__file__).resolve().parents[1]
 USER='divyanshAgarwal123'
 PROJECT=USER+'/'+USER
@@ -82,6 +83,7 @@ def refresh():
     today=datetime.now(timezone.utc).date()
     rows=sorted(merged(date(2021,1,1),today))
     if not rows or len({u for _,u in rows})!=len(rows):raise ValueError('Empty or duplicate merge results')
+    daily=public_days(USER)
     log=commits()
     # Avoid a synthetic profile commit when only the clock has moved.
     with tempfile.TemporaryDirectory(dir=ROOT) as tmp:
@@ -89,9 +91,10 @@ def refresh():
         (stage/'source').mkdir()
         (stage/'assets').mkdir()
         shutil.copyfile(ROOT/'assets/portrait.png',stage/'assets/portrait.png')
-        for f in ('draw.py','verify.py','motion.py','cover.cjs','eyes.cjs'):
+        for f in ('draw.py','verify.py','motion.py','days.py','skyline.py','cover.cjs','eyes.cjs'):
             shutil.copyfile(ROOT/'source'/f,stage/'source'/f)
         shutil.copyfile(ROOT/'README.md',stage/'README.md')
+        write_days(stage/'source/days.tsv', daily)
         with (stage/'source/merges.tsv').open('w') as f:
             f.write('merged_utc\turl\n')
             for stamp,url in rows:f.write(stamp+'\t'+url+'\n')
@@ -99,13 +102,13 @@ def refresh():
         for f in ['draw.py','verify.py']:
             subprocess.run([sys.executable,'-B',str(stage/'source'/f)],check=True,cwd=stage)
         changed=[]
-        for name in ['source/merges.tsv','source/commits.json','assets/cover.svg',
+        for name in ['source/days.tsv','assets/year.svg','source/merges.tsv','source/commits.json','assets/cover.svg',
                      'assets/mute.svg','assets/railgate.svg','assets/claimtrail.svg','SKYLINE.md','COMMITS.md','README.md','assets/scene.json']:
             before,after=ROOT/name,stage/name
             if not before.exists() or before.read_bytes()!=after.read_bytes():
                 before.parent.mkdir(exist_ok=True)
                 os.replace(after,before)
                 changed.append(name)
-        print(f'{len(rows)} public merges, {len(log)} commits, {len(changed)} files changed')
+        print(f'{sum(n for _,n in daily)} contributions over {len(daily)} days, {len(rows)} public merges, {len(log)} commits, {len(changed)} files changed')
         return changed
 if __name__=='__main__': refresh()

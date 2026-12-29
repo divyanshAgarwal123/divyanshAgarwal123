@@ -24,7 +24,7 @@ jobs:
         run: python3 -B source/sync.py
       - name: Publish only changed data and graphics
         run: |
-          git add -- README.md SKYLINE.md COMMITS.md source/merges.tsv source/commits.json assets/scene.json assets/{cover,railgate,mute,claimtrail}.svg
+          git add -- README.md SKYLINE.md COMMITS.md source/merges.tsv source/days.tsv source/commits.json assets/scene.json assets/{cover,year,railgate,mute,claimtrail}.svg
           if git diff --cached --quiet; then
             echo 'The public commit list and skyline are up to date.' >> "$GITHUB_STEP_SUMMARY"
             exit 0

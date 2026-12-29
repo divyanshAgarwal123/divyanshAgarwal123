@@ -1,28 +1,7 @@
 """Animation primitives for a self-contained SVG. No script, remote fonts or remote resources."""
 from html import escape
 from textwrap import wrap
-from hashlib import sha256
-import random
-
-def stage(repos):
-    # Use a stable placement key. Extra stories fill before the next column opens.
-    def key(repo):return sha256(('pune-4'+repo.lower()).encode()).hexdigest()
-    towers=[]
-    for i,repo in enumerate(sorted(repos,key=key)):
-        n=len(repos[repo])
-        cols=max(1 if n<=3 else 2 if n<=10 else 3 if n<=20 else 4,(n+14)//15)
-        rows=(n+cols-1)//cols
-        rng=random.Random(key(repo))
-        rows=min(16,((rows+3)//4)*4+rng.randint(0,2))
-        h=rows*3+5+rng.randint(0,2)
-        towers.append(dict(repo=repo,pr=[num for num,_ in repos[repo]],w=cols*3+2,h=h,y=144-h,cols=cols,rows=rows))
-    width=sum(b['w']+1 for b in towers)
-    scale=286/max(width,1)
-    x=0
-    for b in towers:
-        b['x']=x
-        x+=b['w']+1
-    return towers,scale
+from skyline import front
 
 INK='#121c30'
 YELLOW='#ffdc65'
@@ -39,12 +18,12 @@ def defs(key):
     <path stroke="{INK}" stroke-width="1.6" d="M0 0V5"/></pattern>
     </defs>'''
 
-def mast(x,y,size,ink=INK):
+def mast(x,y,size,ink=INK,light=RED):
     return f'''<g transform="translate({x} {y}) scale({size})" fill="none" stroke="{ink}" stroke-width="2">
     <path d="M-12 0L-1-104H1L12 0M-9-2L8-18L-6-34L5-47L-4-58L3-69L-2-80L2-89
     M9-2L-8-18L6-34L-5-47L4-58L-3-69L2-80L-2-89M0-104V-126M-9-95H8M-7-88H8M-8-68H9"/>
     <path stroke-width="4" d="M-8-102V-86M8-96V-84M-8-77V-62M9-73V-64"/>
-    <circle fill="{RED}" cy="-126" r="3"/></g>'''
+    <circle fill="{light}" cy="-126" r="3"/></g>'''
 
 def msg(row,i,count):
     short=row['repo'].split('/')[-1]
@@ -78,14 +57,15 @@ def reel(n):
     @keyframes logpage{{0%,100%{{opacity:0;transform:translateY(4px)}}{7/n:.3f}%,{94/n:.3f}%{{opacity:1;transform:translateY(0)}}{100/n:.3f}%,99%{{opacity:0;transform:translateY(-4px)}}}}
     .train{{animation:passing 16s linear -6.4s infinite}}
     @keyframes passing{{from{{transform:translateX(-255px)}}82%,100%{{transform:translateX(580px)}}}}
-    .latestlight{{animation:blinkWindow 3s ease-in-out infinite}}
-    @keyframes blinkWindow{{0%,100%{{fill:{RED}}}50%{{fill:{PAPER}}}}}
+    .today{{animation:rise 1.15s cubic-bezier(.25,.7,.3,1) both}}
+    @keyframes rise{{from{{transform:translateY(12px);opacity:.2}}to{{transform:translateY(0);opacity:1}}}}
+    .beacon{{animation:blinkWindow 4s ease-in-out infinite}}
+    @keyframes blinkWindow{{0%,100%{{fill:#ff5364}}50%{{fill:#ff9385}}}}
     .birds{{animation:overpass 23s linear -10s infinite}}
     @keyframes overpass{{0%{{transform:translate(171px,18px)}}85%{{opacity:1}}100%{{transform:translate(-5px,-24px);opacity:0}}}}
     }}</style>'''
 
-def city(towers,latest):
-    rng=random.Random(46)
+def city(towers):
     sky='#91d6ef'
     out=[f'''<g clip-path="url(#cityFrame)"><path fill="{sky}" d="M438 0H1020V240H438Z"/>
     <path fill="#76c5e2" d="M930 134L495 50V19ZM930 134L620 -5H716ZM930 134L800 -5H838ZM930 134L968 -3H1013ZM930 134L475 122V157Z"/>
@@ -95,27 +75,9 @@ def city(towers,latest):
     <path fill="url(#pune-shade)" opacity=".62" d="M469 119L524 108L563 125L617 119L641 131L671 119L729 144L814 120L852 127L910 98L925 99L1000 75V209H490Z"/>
     <path d="M477 139L525 121L552 131L582 132L596 128L615 137L643 138L662 143L683 129L732 151L789 135L802 136L831 128L844 129L884 104L901 100L908 104L928 94L952 101L989 89L1000 88V222H477Z" fill="url(#pune-dots)"/>
     <g class="birds" fill="{INK}"><path d="M834 37q7-2 12 2q6-7 13-6q-9 3-12 10q-6-5-13-6M865 45q6-2 9 1q5-5 10-4q-7 2-9 7q-4-3-10-4M846 61q6-2 9 0q4-5 10-4q-6 1-9 7Z"/></g>
-    <g font-family="Impact,Arial Black,Arial,sans-serif" font-weight="900" fill="{INK}" font-size="77" letter-spacing="-3" transform="skewX(-4)">
-    <text x="555" y="75" textLength="122" lengthAdjust="spacingAndGlyphs">{sum(len(t['pr']) for t in towers)}</text><text x="743" y="75" textLength="75" lengthAdjust="spacingAndGlyphs">{len(towers)}</text></g>
-    <g font-family="Arial, sans-serif" font-size="19" fill="{INK}" font-weight="900" letter-spacing="1">
-    <text x="543" y="102">MERGED PRs</text><text x="735" y="102">REPOS</text></g>
-    <path stroke="{INK}" stroke-width="3.2" d="M709 18L690 103"/>
-    {mast(941,160,1.04)}
+    {mast(941,160,1.04,light=INK)}
     <path stroke="{INK}" fill="none" stroke-width="1.7" d="M937 75Q885 113 794 123M939 90Q812 146 759 132M943 56Q978 87 1017 78M942 65Q985 101 1010 92"/>''']
-    for k,t in enumerate(towers):
-        x,y,w,h=[t[a] for a in ('x','y','w','h')]
-        out.append(f'<g id="building-{k}"><title>{escape(t["repo"])} · {len(t["pr"])} merged</title>')
-        out.append(f'<rect x="{x:.2f}" y="{y:.2f}" width="{w:.2f}" height="{h+2:.2f}" fill="{INK}"/>')
-        out.append(f'<path fill="{INK}" d="M{x:.2f} {y}h{w:.2f}v-1.8h-{w*.2:.2f}v-{k%7}h-{w*.58:.2f}v{k%7}H{x:.2f}Z"/>')
-        if k%3==0:
-            out.append(f'<path stroke="{INK}" stroke-width="1.6" d="M{x+w*.45:.2f} {y}v-{rng.randint(7,18)}m-3 4h6"/>')
-        col=w/(t['cols']*3+2)
-        for i,num in t['cells'].items():
-            xx=x+(2+3*(i%t['cols']))*col
-            yy=y+5.7+3*(i//t['cols'])*1.65
-            hot=latest==f"https://github.com/{t['repo']}/pull/{num}"
-            out.append(f'''<rect id="pr-{k+1}-{num}" x="{xx:.2f}" y="{yy:.2f}" width="{1.83*col:.2f}" height="3" fill="{RED if hot else YELLOW}" class="{'latestlight' if hot else 'pane'}"/>''')
-        out.append('</g>')
+    out.append(front(towers))
     out.append(f'''<path fill="{INK}" d="M449 207H1020V240H449Z"/><path stroke="{PAPER}" stroke-width="2" d="M459 231H1000M600 236H931"/>
     <g transform="translate(465 210)">
     <g class="train" fill="{PAPER}">''')
@@ -124,7 +86,7 @@ def city(towers,latest):
     out.append('</g></g></g>')
     return ''.join(out)
 
-def panel(towers,log,latest):
+def panel(towers,log):
     count=min(len(log),3)
     # The point stops just beside the mouth. The wider lower arc leaves
     # space for three lines without crossing the city or the name burst.
@@ -140,7 +102,7 @@ def panel(towers,log,latest):
     <path fill="url(#emeraldDots)" opacity=".33" d="M0 420H1200V700H0Z"/>
     <path d="M567 684L675 638L577 669M1200 671L1137 633L1200 656" fill="{INK}"/>
     <g id="skyline" transform="translate(-491 420) scale(1.03 1.1666667)">
-        {city(towers,latest)}
+        {city(towers)}
     </g>
     <path d="M506 420L552 700" stroke="{INK}" stroke-width="19"/>
     <path d="M506 420L552 700" stroke="{PAPER}" stroke-width="10"/>

@@ -1,0 +1,1647 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" width="1440" height="520">
+    <title>1,319 contributions over 119 active days in Pune</title>
+    <desc>Each column runs from Sunday in the back to Saturday in the front. Higher buildings show busier days. Pink lights mark merged pull requests.</desc>
+    <style>@media (prefers-reduced-motion:no-preference){
+      .spark{animation:signal 3.8s ease-in-out infinite}
+      @keyframes signal{0%,100%{fill:#ff5364}50%{fill:#ffb28c}}
+    }</style>
+    <path fill="#121c30" d="M0 0H1440V520H0Z"/>
+    <circle cx="1139" cy="215" r="134" fill="#244566"/>
+    <path transform="translate(0 50)" fill="#1c3351" d="M0 195L88 181L149 204L276 148L319 175L384 159L466 196L545 161L590 172L664 135L743 178L821 174L901 139L1010 169L1096 132L1197 180L1320 157L1440 196V377H0Z"/>
+    <path transform="translate(0 50)" fill="#182942" d="M0 208L122 231L168 206L243 224L382 182L510 211L563 199L696 232L865 192L927 203L1015 196L1129 221L1211 204L1333 179L1440 229V395H0Z"/>
+    <g font-family="Arial,Helvetica,sans-serif" fill="#fffae8">
+      <text x="52" y="84" font-weight="900" font-size="62" letter-spacing="-2">1,319 contributions</text>
+      <text x="55" y="124" font-size="26" fill="#a4c8df">119 active days   ·   28 Dec 2025 – 29 Dec 2026</text>
+      <circle cx="1157" cy="62" r="6.5" fill="#ff5364"/><text x="1175" y="69" font-size="24" font-weight="bold">External PR merged</text>
+    </g>
+<g id="plot-2025-12-28" data-count="0" data-merges="0"><title>2025-12-28 · 0 contributions</title>
+<path d="M123.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-04" data-count="0" data-merges="0"><title>2026-01-04 · 0 contributions</title>
+<path d="M147.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-11" data-count="0" data-merges="0"><title>2026-01-11 · 0 contributions</title>
+<path d="M171.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-18" data-count="0" data-merges="0"><title>2026-01-18 · 0 contributions</title>
+<path d="M195.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-25" data-count="13" data-merges="0"><title>2026-01-25 · 13 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M211.00 332h21v-87.94h-21Z"/>
+                <path fill="#155563" d="M232.00 332l8 -13v-87.94l-8 13Z"/>
+                <path fill="#8af5dc" d="M219.00 231.06h21l-8 13h-21Z"/></g>
+<path d="M214.00 326h15M214.00 319h15M214.00 312h15M214.00 305h15M214.00 298h15M214.00 291h15M214.00 284h15M214.00 277h15M214.00 270h15M214.00 263h15M214.00 256h15M214.00 249h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-02-01" data-count="0" data-merges="0"><title>2026-02-01 · 0 contributions</title>
+<path d="M243.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-08" data-count="0" data-merges="0"><title>2026-02-08 · 0 contributions</title>
+<path d="M267.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-15" data-count="11" data-merges="0"><title>2026-02-15 · 11 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M283.00 332h21v-82.8h-21Z"/>
+                <path fill="#155563" d="M304.00 332l8 -13v-82.8l-8 13Z"/>
+                <path fill="#8af5dc" d="M291.00 236.2h21l-8 13h-21Z"/></g>
+<path d="M286.00 326h15M286.00 319h15M286.00 312h15M286.00 305h15M286.00 298h15M286.00 291h15M286.00 284h15M286.00 277h15M286.00 270h15M286.00 263h15M286.00 256h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-02-22" data-count="0" data-merges="0"><title>2026-02-22 · 0 contributions</title>
+<path d="M315.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-01" data-count="0" data-merges="0"><title>2026-03-01 · 0 contributions</title>
+<path d="M339.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-08" data-count="0" data-merges="0"><title>2026-03-08 · 0 contributions</title>
+<path d="M363.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-15" data-count="0" data-merges="0"><title>2026-03-15 · 0 contributions</title>
+<path d="M387.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-22" data-count="2" data-merges="0"><title>2026-03-22 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M403.00 332h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M424.00 332l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M411.00 282.39h21l-8 13h-21Z"/></g>
+<path d="M406.00 326h15M406.00 319h15M406.00 312h15M406.00 305h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-03-29" data-count="1" data-merges="0"><title>2026-03-29 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M427.00 332h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M448.00 332l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M435.00 295.9h21l-8 13h-21Z"/></g>
+<path d="M430.00 326h15M430.00 319h15M430.00 312h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-05" data-count="7" data-merges="0"><title>2026-04-05 · 7 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M451.00 332h21v-69.29h-21Z"/>
+                <path fill="#155563" d="M472.00 332l8 -13v-69.29l-8 13Z"/>
+                <path fill="#8af5dc" d="M459.00 249.70999999999998h21l-8 13h-21Z"/></g>
+<path d="M454.00 326h15M454.00 319h15M454.00 312h15M454.00 305h15M454.00 298h15M454.00 291h15M454.00 284h15M454.00 277h15M454.00 270h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-12" data-count="12" data-merges="0"><title>2026-04-12 · 12 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M475.00 332h21v-85.47h-21Z"/>
+                <path fill="#155563" d="M496.00 332l8 -13v-85.47l-8 13Z"/>
+                <path fill="#8af5dc" d="M483.00 233.53h21l-8 13h-21Z"/></g>
+<path d="M478.00 326h15M478.00 319h15M478.00 312h15M478.00 305h15M478.00 298h15M478.00 291h15M478.00 284h15M478.00 277h15M478.00 270h15M478.00 263h15M478.00 256h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-19" data-count="0" data-merges="0"><title>2026-04-19 · 0 contributions</title>
+<path d="M507.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-26" data-count="5" data-merges="0"><title>2026-04-26 · 5 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M523.00 332h21v-59.71h-21Z"/>
+                <path fill="#155563" d="M544.00 332l8 -13v-59.71l-8 13Z"/>
+                <path fill="#8af5dc" d="M531.00 259.29h21l-8 13h-21Z"/></g>
+<path d="M526.00 326h15M526.00 319h15M526.00 312h15M526.00 305h15M526.00 298h15M526.00 291h15M526.00 284h15M526.00 277h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-05-03" data-count="6" data-merges="0"><title>2026-05-03 · 6 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M547.00 332h21v-64.84h-21Z"/>
+                <path fill="#155563" d="M568.00 332l8 -13v-64.84l-8 13Z"/>
+                <path fill="#8af5dc" d="M555.00 254.16h21l-8 13h-21Z"/></g>
+<path d="M550.00 326h15M550.00 319h15M550.00 312h15M550.00 305h15M550.00 298h15M550.00 291h15M550.00 284h15M550.00 277h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-05-10" data-count="0" data-merges="0"><title>2026-05-10 · 0 contributions</title>
+<path d="M579.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-17" data-count="0" data-merges="0"><title>2026-05-17 · 0 contributions</title>
+<path d="M603.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-24" data-count="0" data-merges="0"><title>2026-05-24 · 0 contributions</title>
+<path d="M627.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-31" data-count="0" data-merges="0"><title>2026-05-31 · 0 contributions</title>
+<path d="M651.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-07" data-count="0" data-merges="0"><title>2026-06-07 · 0 contributions</title>
+<path d="M675.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-14" data-count="0" data-merges="0"><title>2026-06-14 · 0 contributions</title>
+<path d="M699.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-21" data-count="1" data-merges="0"><title>2026-06-21 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M715.00 332h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M736.00 332l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M723.00 295.9h21l-8 13h-21Z"/></g>
+<path d="M718.00 326h15M718.00 319h15M718.00 312h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-06-28" data-count="0" data-merges="0"><title>2026-06-28 · 0 contributions</title>
+<path d="M747.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-05" data-count="0" data-merges="0"><title>2026-07-05 · 0 contributions</title>
+<path d="M771.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-12" data-count="0" data-merges="0"><title>2026-07-12 · 0 contributions</title>
+<path d="M795.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-19" data-count="0" data-merges="0"><title>2026-07-19 · 0 contributions</title>
+<path d="M819.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-26" data-count="0" data-merges="0"><title>2026-07-26 · 0 contributions</title>
+<path d="M843.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-02" data-count="0" data-merges="0"><title>2026-08-02 · 0 contributions</title>
+<path d="M867.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-09" data-count="0" data-merges="0"><title>2026-08-09 · 0 contributions</title>
+<path d="M891.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-16" data-count="0" data-merges="0"><title>2026-08-16 · 0 contributions</title>
+<path d="M915.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-23" data-count="0" data-merges="0"><title>2026-08-23 · 0 contributions</title>
+<path d="M939.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-30" data-count="0" data-merges="0"><title>2026-08-30 · 0 contributions</title>
+<path d="M963.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-06" data-count="0" data-merges="0"><title>2026-09-06 · 0 contributions</title>
+<path d="M987.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-13" data-count="2" data-merges="0"><title>2026-09-13 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1003.00 332h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M1024.00 332l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M1011.00 282.39h21l-8 13h-21Z"/></g>
+<path d="M1006.00 326h15M1006.00 319h15M1006.00 312h15M1006.00 305h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-09-20" data-count="0" data-merges="0"><title>2026-09-20 · 0 contributions</title>
+<path d="M1035.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-27" data-count="0" data-merges="0"><title>2026-09-27 · 0 contributions</title>
+<path d="M1059.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-04" data-count="1" data-merges="0"><title>2026-10-04 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1075.00 332h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M1096.00 332l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M1083.00 295.9h21l-8 13h-21Z"/></g>
+<path d="M1078.00 326h15M1078.00 319h15M1078.00 312h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-10-11" data-count="2" data-merges="0"><title>2026-10-11 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1099.00 332h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M1120.00 332l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M1107.00 282.39h21l-8 13h-21Z"/></g>
+<path d="M1102.00 326h15M1102.00 319h15M1102.00 312h15M1102.00 305h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-10-18" data-count="0" data-merges="0"><title>2026-10-18 · 0 contributions</title>
+<path d="M1131.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-25" data-count="32" data-merges="6"><title>2026-10-25 · 32 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1147.00 332h21v-116.51h-21Z"/>
+                <path fill="#69482f" d="M1168.00 332l8 -13v-116.51l-8 13Z"/>
+                <path fill="#ffdc65" d="M1155.00 202.49h21l-8 13h-21Z"/></g>
+<path d="M1150.00 326h15M1150.00 319h15M1150.00 312h15M1150.00 305h15M1150.00 298h15M1150.00 291h15M1150.00 284h15M1150.00 277h15M1150.00 270h15M1150.00 263h15M1150.00 256h15M1150.00 249h15M1150.00 242h15M1150.00 235h15M1150.00 228h15M1150.00 221h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1161.00 208.49v-12"/><circle class="spark" cx="1161.00" cy="196.49" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-01" data-count="2" data-merges="0"><title>2026-11-01 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1171.00 332h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M1192.00 332l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M1179.00 282.39h21l-8 13h-21Z"/></g>
+<path d="M1174.00 326h15M1174.00 319h15M1174.00 312h15M1174.00 305h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-11-08" data-count="0" data-merges="0"><title>2026-11-08 · 0 contributions</title>
+<path d="M1203.00 319h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-11-15" data-count="8" data-merges="0"><title>2026-11-15 · 8 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1219.00 332h21v-73.22h-21Z"/>
+                <path fill="#155563" d="M1240.00 332l8 -13v-73.22l-8 13Z"/>
+                <path fill="#8af5dc" d="M1227.00 245.78h21l-8 13h-21Z"/></g>
+<path d="M1222.00 326h15M1222.00 319h15M1222.00 312h15M1222.00 305h15M1222.00 298h15M1222.00 291h15M1222.00 284h15M1222.00 277h15M1222.00 270h15M1222.00 263h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-11-22" data-count="80" data-merges="18"><title>2026-11-22 · 80 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1243.00 332h21v-146.44h-21Z"/>
+                <path fill="#69482f" d="M1264.00 332l8 -13v-146.44l-8 13Z"/>
+                <path fill="#ffdc65" d="M1251.00 172.56h21l-8 13h-21Z"/></g>
+<path d="M1246.00 326h15M1246.00 319h15M1246.00 312h15M1246.00 305h15M1246.00 298h15M1246.00 291h15M1246.00 284h15M1246.00 277h15M1246.00 270h15M1246.00 263h15M1246.00 256h15M1246.00 249h15M1246.00 242h15M1246.00 235h15M1246.00 228h15M1246.00 221h15M1246.00 214h15M1246.00 207h15M1246.00 200h15M1246.00 193h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1257.00 178.56v-12"/><circle class="spark" cx="1257.00" cy="166.56" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-29" data-count="10" data-merges="11"><title>2026-11-29 · 10 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1267.00 332h21v-79.91h-21Z"/>
+                <path fill="#155563" d="M1288.00 332l8 -13v-79.91l-8 13Z"/>
+                <path fill="#8af5dc" d="M1275.00 239.09h21l-8 13h-21Z"/></g>
+<path d="M1270.00 326h15M1270.00 319h15M1270.00 312h15M1270.00 305h15M1270.00 298h15M1270.00 291h15M1270.00 284h15M1270.00 277h15M1270.00 270h15M1270.00 263h15M1270.00 256h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1281.00 245.09v-12"/><circle class="spark" cx="1281.00" cy="233.09" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-06" data-count="6" data-merges="1"><title>2026-12-06 · 6 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1291.00 332h21v-64.84h-21Z"/>
+                <path fill="#155563" d="M1312.00 332l8 -13v-64.84l-8 13Z"/>
+                <path fill="#8af5dc" d="M1299.00 254.16h21l-8 13h-21Z"/></g>
+<path d="M1294.00 326h15M1294.00 319h15M1294.00 312h15M1294.00 305h15M1294.00 298h15M1294.00 291h15M1294.00 284h15M1294.00 277h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1305.00 260.15999999999997v-12"/><circle class="spark" cx="1305.00" cy="248.16" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-13" data-count="9" data-merges="5"><title>2026-12-13 · 9 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1315.00 332h21v-76.73h-21Z"/>
+                <path fill="#155563" d="M1336.00 332l8 -13v-76.73l-8 13Z"/>
+                <path fill="#8af5dc" d="M1323.00 242.26999999999998h21l-8 13h-21Z"/></g>
+<path d="M1318.00 326h15M1318.00 319h15M1318.00 312h15M1318.00 305h15M1318.00 298h15M1318.00 291h15M1318.00 284h15M1318.00 277h15M1318.00 270h15M1318.00 263h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1329.00 248.26999999999998v-12"/><circle class="spark" cx="1329.00" cy="236.26999999999998" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-20" data-count="7" data-merges="1"><title>2026-12-20 · 7 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1339.00 332h21v-69.29h-21Z"/>
+                <path fill="#155563" d="M1360.00 332l8 -13v-69.29l-8 13Z"/>
+                <path fill="#8af5dc" d="M1347.00 249.70999999999998h21l-8 13h-21Z"/></g>
+<path d="M1342.00 326h15M1342.00 319h15M1342.00 312h15M1342.00 305h15M1342.00 298h15M1342.00 291h15M1342.00 284h15M1342.00 277h15M1342.00 270h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1353.00 255.70999999999998v-12"/><circle class="spark" cx="1353.00" cy="243.70999999999998" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-27" data-count="4" data-merges="0"><title>2026-12-27 · 4 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1363.00 332h21v-53.63h-21Z"/>
+                <path fill="#225374" d="M1384.00 332l8 -13v-53.63l-8 13Z"/>
+                <path fill="#96cfee" d="M1371.00 265.37h21l-8 13h-21Z"/></g>
+<path d="M1366.00 326h15M1366.00 319h15M1366.00 312h15M1366.00 305h15M1366.00 298h15M1366.00 291h15M1366.00 284h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2025-12-29" data-count="0" data-merges="0"><title>2025-12-29 · 0 contributions</title>
+<path d="M113.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-05" data-count="0" data-merges="0"><title>2026-01-05 · 0 contributions</title>
+<path d="M137.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-12" data-count="0" data-merges="0"><title>2026-01-12 · 0 contributions</title>
+<path d="M161.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-19" data-count="0" data-merges="0"><title>2026-01-19 · 0 contributions</title>
+<path d="M185.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-26" data-count="0" data-merges="0"><title>2026-01-26 · 0 contributions</title>
+<path d="M209.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-02" data-count="0" data-merges="0"><title>2026-02-02 · 0 contributions</title>
+<path d="M233.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-09" data-count="0" data-merges="0"><title>2026-02-09 · 0 contributions</title>
+<path d="M257.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-16" data-count="0" data-merges="0"><title>2026-02-16 · 0 contributions</title>
+<path d="M281.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-23" data-count="0" data-merges="0"><title>2026-02-23 · 0 contributions</title>
+<path d="M305.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-02" data-count="0" data-merges="0"><title>2026-03-02 · 0 contributions</title>
+<path d="M329.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-09" data-count="0" data-merges="0"><title>2026-03-09 · 0 contributions</title>
+<path d="M353.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-16" data-count="0" data-merges="0"><title>2026-03-16 · 0 contributions</title>
+<path d="M377.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-23" data-count="0" data-merges="0"><title>2026-03-23 · 0 contributions</title>
+<path d="M401.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-30" data-count="2" data-merges="0"><title>2026-03-30 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M417.00 348h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M438.00 348l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M425.00 298.39h21l-8 13h-21Z"/></g>
+<path d="M420.00 342h15M420.00 335h15M420.00 328h15M420.00 321h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-06" data-count="9" data-merges="0"><title>2026-04-06 · 9 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M441.00 348h21v-76.73h-21Z"/>
+                <path fill="#155563" d="M462.00 348l8 -13v-76.73l-8 13Z"/>
+                <path fill="#8af5dc" d="M449.00 258.27h21l-8 13h-21Z"/></g>
+<path d="M444.00 342h15M444.00 335h15M444.00 328h15M444.00 321h15M444.00 314h15M444.00 307h15M444.00 300h15M444.00 293h15M444.00 286h15M444.00 279h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-13" data-count="9" data-merges="0"><title>2026-04-13 · 9 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M465.00 348h21v-76.73h-21Z"/>
+                <path fill="#155563" d="M486.00 348l8 -13v-76.73l-8 13Z"/>
+                <path fill="#8af5dc" d="M473.00 258.27h21l-8 13h-21Z"/></g>
+<path d="M468.00 342h15M468.00 335h15M468.00 328h15M468.00 321h15M468.00 314h15M468.00 307h15M468.00 300h15M468.00 293h15M468.00 286h15M468.00 279h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-20" data-count="0" data-merges="0"><title>2026-04-20 · 0 contributions</title>
+<path d="M497.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-27" data-count="0" data-merges="0"><title>2026-04-27 · 0 contributions</title>
+<path d="M521.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-04" data-count="0" data-merges="0"><title>2026-05-04 · 0 contributions</title>
+<path d="M545.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-11" data-count="1" data-merges="0"><title>2026-05-11 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M561.00 348h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M582.00 348l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M569.00 311.9h21l-8 13h-21Z"/></g>
+<path d="M564.00 342h15M564.00 335h15M564.00 328h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-05-18" data-count="0" data-merges="0"><title>2026-05-18 · 0 contributions</title>
+<path d="M593.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-25" data-count="0" data-merges="0"><title>2026-05-25 · 0 contributions</title>
+<path d="M617.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-01" data-count="0" data-merges="0"><title>2026-06-01 · 0 contributions</title>
+<path d="M641.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-08" data-count="0" data-merges="0"><title>2026-06-08 · 0 contributions</title>
+<path d="M665.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-15" data-count="0" data-merges="0"><title>2026-06-15 · 0 contributions</title>
+<path d="M689.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-22" data-count="2" data-merges="0"><title>2026-06-22 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M705.00 348h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M726.00 348l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M713.00 298.39h21l-8 13h-21Z"/></g>
+<path d="M708.00 342h15M708.00 335h15M708.00 328h15M708.00 321h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-06-29" data-count="0" data-merges="0"><title>2026-06-29 · 0 contributions</title>
+<path d="M737.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-06" data-count="0" data-merges="0"><title>2026-07-06 · 0 contributions</title>
+<path d="M761.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-13" data-count="0" data-merges="0"><title>2026-07-13 · 0 contributions</title>
+<path d="M785.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-20" data-count="0" data-merges="0"><title>2026-07-20 · 0 contributions</title>
+<path d="M809.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-27" data-count="3" data-merges="0"><title>2026-07-27 · 3 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M825.00 348h21v-46.2h-21Z"/>
+                <path fill="#225374" d="M846.00 348l8 -13v-46.2l-8 13Z"/>
+                <path fill="#96cfee" d="M833.00 288.8h21l-8 13h-21Z"/></g>
+<path d="M828.00 342h15M828.00 335h15M828.00 328h15M828.00 321h15M828.00 314h15M828.00 307h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-08-03" data-count="2" data-merges="0"><title>2026-08-03 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M849.00 348h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M870.00 348l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M857.00 298.39h21l-8 13h-21Z"/></g>
+<path d="M852.00 342h15M852.00 335h15M852.00 328h15M852.00 321h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-08-10" data-count="0" data-merges="0"><title>2026-08-10 · 0 contributions</title>
+<path d="M881.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-17" data-count="0" data-merges="0"><title>2026-08-17 · 0 contributions</title>
+<path d="M905.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-24" data-count="0" data-merges="0"><title>2026-08-24 · 0 contributions</title>
+<path d="M929.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-31" data-count="7" data-merges="0"><title>2026-08-31 · 7 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M945.00 348h21v-69.29h-21Z"/>
+                <path fill="#155563" d="M966.00 348l8 -13v-69.29l-8 13Z"/>
+                <path fill="#8af5dc" d="M953.00 265.71h21l-8 13h-21Z"/></g>
+<path d="M948.00 342h15M948.00 335h15M948.00 328h15M948.00 321h15M948.00 314h15M948.00 307h15M948.00 300h15M948.00 293h15M948.00 286h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-09-07" data-count="5" data-merges="0"><title>2026-09-07 · 5 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M969.00 348h21v-59.71h-21Z"/>
+                <path fill="#155563" d="M990.00 348l8 -13v-59.71l-8 13Z"/>
+                <path fill="#8af5dc" d="M977.00 275.29h21l-8 13h-21Z"/></g>
+<path d="M972.00 342h15M972.00 335h15M972.00 328h15M972.00 321h15M972.00 314h15M972.00 307h15M972.00 300h15M972.00 293h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-09-14" data-count="1" data-merges="0"><title>2026-09-14 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M993.00 348h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M1014.00 348l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M1001.00 311.9h21l-8 13h-21Z"/></g>
+<path d="M996.00 342h15M996.00 335h15M996.00 328h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-09-21" data-count="0" data-merges="0"><title>2026-09-21 · 0 contributions</title>
+<path d="M1025.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-28" data-count="0" data-merges="0"><title>2026-09-28 · 0 contributions</title>
+<path d="M1049.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-05" data-count="4" data-merges="0"><title>2026-10-05 · 4 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1065.00 348h21v-53.63h-21Z"/>
+                <path fill="#225374" d="M1086.00 348l8 -13v-53.63l-8 13Z"/>
+                <path fill="#96cfee" d="M1073.00 281.37h21l-8 13h-21Z"/></g>
+<path d="M1068.00 342h15M1068.00 335h15M1068.00 328h15M1068.00 321h15M1068.00 314h15M1068.00 307h15M1068.00 300h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-10-12" data-count="0" data-merges="0"><title>2026-10-12 · 0 contributions</title>
+<path d="M1097.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-19" data-count="0" data-merges="0"><title>2026-10-19 · 0 contributions</title>
+<path d="M1121.00 335h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-26" data-count="6" data-merges="6"><title>2026-10-26 · 6 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1137.00 348h21v-64.84h-21Z"/>
+                <path fill="#155563" d="M1158.00 348l8 -13v-64.84l-8 13Z"/>
+                <path fill="#8af5dc" d="M1145.00 270.15999999999997h21l-8 13h-21Z"/></g>
+<path d="M1140.00 342h15M1140.00 335h15M1140.00 328h15M1140.00 321h15M1140.00 314h15M1140.00 307h15M1140.00 300h15M1140.00 293h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1151.00 276.15999999999997v-12"/><circle class="spark" cx="1151.00" cy="264.15999999999997" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-02" data-count="7" data-merges="0"><title>2026-11-02 · 7 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1161.00 348h21v-69.29h-21Z"/>
+                <path fill="#155563" d="M1182.00 348l8 -13v-69.29l-8 13Z"/>
+                <path fill="#8af5dc" d="M1169.00 265.71h21l-8 13h-21Z"/></g>
+<path d="M1164.00 342h15M1164.00 335h15M1164.00 328h15M1164.00 321h15M1164.00 314h15M1164.00 307h15M1164.00 300h15M1164.00 293h15M1164.00 286h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-11-09" data-count="3" data-merges="0"><title>2026-11-09 · 3 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1185.00 348h21v-46.2h-21Z"/>
+                <path fill="#225374" d="M1206.00 348l8 -13v-46.2l-8 13Z"/>
+                <path fill="#96cfee" d="M1193.00 288.8h21l-8 13h-21Z"/></g>
+<path d="M1188.00 342h15M1188.00 335h15M1188.00 328h15M1188.00 321h15M1188.00 314h15M1188.00 307h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-11-16" data-count="90" data-merges="24"><title>2026-11-16 · 90 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1209.00 348h21v-150.32h-21Z"/>
+                <path fill="#69482f" d="M1230.00 348l8 -13v-150.32l-8 13Z"/>
+                <path fill="#ffdc65" d="M1217.00 184.68h21l-8 13h-21Z"/></g>
+<path d="M1212.00 342h15M1212.00 335h15M1212.00 328h15M1212.00 321h15M1212.00 314h15M1212.00 307h15M1212.00 300h15M1212.00 293h15M1212.00 286h15M1212.00 279h15M1212.00 272h15M1212.00 265h15M1212.00 258h15M1212.00 251h15M1212.00 244h15M1212.00 237h15M1212.00 230h15M1212.00 223h15M1212.00 216h15M1212.00 209h15M1212.00 202h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1223.00 190.68v-12"/><circle class="spark" cx="1223.00" cy="178.68" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-23" data-count="49" data-merges="16"><title>2026-11-23 · 49 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1233.00 348h21v-130.36h-21Z"/>
+                <path fill="#69482f" d="M1254.00 348l8 -13v-130.36l-8 13Z"/>
+                <path fill="#ffdc65" d="M1241.00 204.64h21l-8 13h-21Z"/></g>
+<path d="M1236.00 342h15M1236.00 335h15M1236.00 328h15M1236.00 321h15M1236.00 314h15M1236.00 307h15M1236.00 300h15M1236.00 293h15M1236.00 286h15M1236.00 279h15M1236.00 272h15M1236.00 265h15M1236.00 258h15M1236.00 251h15M1236.00 244h15M1236.00 237h15M1236.00 230h15M1236.00 223h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1247.00 210.64v-12"/><circle class="spark" cx="1247.00" cy="198.64" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-30" data-count="12" data-merges="1"><title>2026-11-30 · 12 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1257.00 348h21v-85.47h-21Z"/>
+                <path fill="#155563" d="M1278.00 348l8 -13v-85.47l-8 13Z"/>
+                <path fill="#8af5dc" d="M1265.00 249.53h21l-8 13h-21Z"/></g>
+<path d="M1260.00 342h15M1260.00 335h15M1260.00 328h15M1260.00 321h15M1260.00 314h15M1260.00 307h15M1260.00 300h15M1260.00 293h15M1260.00 286h15M1260.00 279h15M1260.00 272h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1271.00 255.53v-12"/><circle class="spark" cx="1271.00" cy="243.53" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-07" data-count="2" data-merges="0"><title>2026-12-07 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1281.00 348h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M1302.00 348l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M1289.00 298.39h21l-8 13h-21Z"/></g>
+<path d="M1284.00 342h15M1284.00 335h15M1284.00 328h15M1284.00 321h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-12-14" data-count="7" data-merges="1"><title>2026-12-14 · 7 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1305.00 348h21v-69.29h-21Z"/>
+                <path fill="#155563" d="M1326.00 348l8 -13v-69.29l-8 13Z"/>
+                <path fill="#8af5dc" d="M1313.00 265.71h21l-8 13h-21Z"/></g>
+<path d="M1308.00 342h15M1308.00 335h15M1308.00 328h15M1308.00 321h15M1308.00 314h15M1308.00 307h15M1308.00 300h15M1308.00 293h15M1308.00 286h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1319.00 271.71v-12"/><circle class="spark" cx="1319.00" cy="259.71" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-21" data-count="5" data-merges="0"><title>2026-12-21 · 5 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1329.00 348h21v-59.71h-21Z"/>
+                <path fill="#155563" d="M1350.00 348l8 -13v-59.71l-8 13Z"/>
+                <path fill="#8af5dc" d="M1337.00 275.29h21l-8 13h-21Z"/></g>
+<path d="M1332.00 342h15M1332.00 335h15M1332.00 328h15M1332.00 321h15M1332.00 314h15M1332.00 307h15M1332.00 300h15M1332.00 293h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-12-28" data-count="5" data-merges="0"><title>2026-12-28 · 5 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1353.00 348h21v-59.71h-21Z"/>
+                <path fill="#155563" d="M1374.00 348l8 -13v-59.71l-8 13Z"/>
+                <path fill="#8af5dc" d="M1361.00 275.29h21l-8 13h-21Z"/></g>
+<path d="M1356.00 342h15M1356.00 335h15M1356.00 328h15M1356.00 321h15M1356.00 314h15M1356.00 307h15M1356.00 300h15M1356.00 293h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2025-12-30" data-count="0" data-merges="0"><title>2025-12-30 · 0 contributions</title>
+<path d="M103.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-06" data-count="0" data-merges="0"><title>2026-01-06 · 0 contributions</title>
+<path d="M127.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-13" data-count="0" data-merges="0"><title>2026-01-13 · 0 contributions</title>
+<path d="M151.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-20" data-count="0" data-merges="0"><title>2026-01-20 · 0 contributions</title>
+<path d="M175.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-27" data-count="0" data-merges="0"><title>2026-01-27 · 0 contributions</title>
+<path d="M199.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-03" data-count="0" data-merges="0"><title>2026-02-03 · 0 contributions</title>
+<path d="M223.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-10" data-count="0" data-merges="0"><title>2026-02-10 · 0 contributions</title>
+<path d="M247.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-17" data-count="12" data-merges="0"><title>2026-02-17 · 12 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M263.00 364h21v-85.47h-21Z"/>
+                <path fill="#155563" d="M284.00 364l8 -13v-85.47l-8 13Z"/>
+                <path fill="#8af5dc" d="M271.00 265.53h21l-8 13h-21Z"/></g>
+<path d="M266.00 358h15M266.00 351h15M266.00 344h15M266.00 337h15M266.00 330h15M266.00 323h15M266.00 316h15M266.00 309h15M266.00 302h15M266.00 295h15M266.00 288h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-02-24" data-count="0" data-merges="0"><title>2026-02-24 · 0 contributions</title>
+<path d="M295.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-03" data-count="0" data-merges="0"><title>2026-03-03 · 0 contributions</title>
+<path d="M319.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-10" data-count="0" data-merges="0"><title>2026-03-10 · 0 contributions</title>
+<path d="M343.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-17" data-count="0" data-merges="0"><title>2026-03-17 · 0 contributions</title>
+<path d="M367.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-24" data-count="0" data-merges="0"><title>2026-03-24 · 0 contributions</title>
+<path d="M391.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-31" data-count="0" data-merges="0"><title>2026-03-31 · 0 contributions</title>
+<path d="M415.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-07" data-count="3" data-merges="0"><title>2026-04-07 · 3 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M431.00 364h21v-46.2h-21Z"/>
+                <path fill="#225374" d="M452.00 364l8 -13v-46.2l-8 13Z"/>
+                <path fill="#96cfee" d="M439.00 304.8h21l-8 13h-21Z"/></g>
+<path d="M434.00 358h15M434.00 351h15M434.00 344h15M434.00 337h15M434.00 330h15M434.00 323h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-14" data-count="0" data-merges="0"><title>2026-04-14 · 0 contributions</title>
+<path d="M463.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-21" data-count="0" data-merges="0"><title>2026-04-21 · 0 contributions</title>
+<path d="M487.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-28" data-count="0" data-merges="0"><title>2026-04-28 · 0 contributions</title>
+<path d="M511.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-05" data-count="0" data-merges="0"><title>2026-05-05 · 0 contributions</title>
+<path d="M535.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-12" data-count="0" data-merges="0"><title>2026-05-12 · 0 contributions</title>
+<path d="M559.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-19" data-count="0" data-merges="0"><title>2026-05-19 · 0 contributions</title>
+<path d="M583.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-26" data-count="0" data-merges="0"><title>2026-05-26 · 0 contributions</title>
+<path d="M607.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-02" data-count="0" data-merges="0"><title>2026-06-02 · 0 contributions</title>
+<path d="M631.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-09" data-count="0" data-merges="0"><title>2026-06-09 · 0 contributions</title>
+<path d="M655.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-16" data-count="0" data-merges="0"><title>2026-06-16 · 0 contributions</title>
+<path d="M679.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-23" data-count="0" data-merges="0"><title>2026-06-23 · 0 contributions</title>
+<path d="M703.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-30" data-count="0" data-merges="0"><title>2026-06-30 · 0 contributions</title>
+<path d="M727.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-07" data-count="0" data-merges="0"><title>2026-07-07 · 0 contributions</title>
+<path d="M751.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-14" data-count="0" data-merges="0"><title>2026-07-14 · 0 contributions</title>
+<path d="M775.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-21" data-count="0" data-merges="0"><title>2026-07-21 · 0 contributions</title>
+<path d="M799.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-28" data-count="0" data-merges="0"><title>2026-07-28 · 0 contributions</title>
+<path d="M823.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-04" data-count="0" data-merges="0"><title>2026-08-04 · 0 contributions</title>
+<path d="M847.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-11" data-count="0" data-merges="0"><title>2026-08-11 · 0 contributions</title>
+<path d="M871.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-18" data-count="0" data-merges="0"><title>2026-08-18 · 0 contributions</title>
+<path d="M895.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-25" data-count="0" data-merges="0"><title>2026-08-25 · 0 contributions</title>
+<path d="M919.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-01" data-count="0" data-merges="0"><title>2026-09-01 · 0 contributions</title>
+<path d="M943.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-08" data-count="0" data-merges="0"><title>2026-09-08 · 0 contributions</title>
+<path d="M967.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-15" data-count="5" data-merges="0"><title>2026-09-15 · 5 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M983.00 364h21v-59.71h-21Z"/>
+                <path fill="#155563" d="M1004.00 364l8 -13v-59.71l-8 13Z"/>
+                <path fill="#8af5dc" d="M991.00 291.29h21l-8 13h-21Z"/></g>
+<path d="M986.00 358h15M986.00 351h15M986.00 344h15M986.00 337h15M986.00 330h15M986.00 323h15M986.00 316h15M986.00 309h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-09-22" data-count="0" data-merges="1"><title>2026-09-22 · 0 contributions</title>
+<path d="M1015.00 351h21l-8 13h-21Z" fill="#304862"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1021.00 357.0v-12"/><circle class="spark" cx="1021.00" cy="345.0" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-09-29" data-count="0" data-merges="0"><title>2026-09-29 · 0 contributions</title>
+<path d="M1039.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-06" data-count="1" data-merges="0"><title>2026-10-06 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1055.00 364h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M1076.00 364l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M1063.00 327.9h21l-8 13h-21Z"/></g>
+<path d="M1058.00 358h15M1058.00 351h15M1058.00 344h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-10-13" data-count="0" data-merges="0"><title>2026-10-13 · 0 contributions</title>
+<path d="M1087.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-20" data-count="0" data-merges="0"><title>2026-10-20 · 0 contributions</title>
+<path d="M1111.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-27" data-count="3" data-merges="0"><title>2026-10-27 · 3 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1127.00 364h21v-46.2h-21Z"/>
+                <path fill="#225374" d="M1148.00 364l8 -13v-46.2l-8 13Z"/>
+                <path fill="#96cfee" d="M1135.00 304.8h21l-8 13h-21Z"/></g>
+<path d="M1130.00 358h15M1130.00 351h15M1130.00 344h15M1130.00 337h15M1130.00 330h15M1130.00 323h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-11-03" data-count="1" data-merges="0"><title>2026-11-03 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1151.00 364h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M1172.00 364l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M1159.00 327.9h21l-8 13h-21Z"/></g>
+<path d="M1154.00 358h15M1154.00 351h15M1154.00 344h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-11-10" data-count="0" data-merges="0"><title>2026-11-10 · 0 contributions</title>
+<path d="M1183.00 351h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-11-17" data-count="94" data-merges="38"><title>2026-11-17 · 94 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1199.00 364h21v-151.75h-21Z"/>
+                <path fill="#69482f" d="M1220.00 364l8 -13v-151.75l-8 13Z"/>
+                <path fill="#ffdc65" d="M1207.00 199.25h21l-8 13h-21Z"/></g>
+<path d="M1202.00 358h15M1202.00 351h15M1202.00 344h15M1202.00 337h15M1202.00 330h15M1202.00 323h15M1202.00 316h15M1202.00 309h15M1202.00 302h15M1202.00 295h15M1202.00 288h15M1202.00 281h15M1202.00 274h15M1202.00 267h15M1202.00 260h15M1202.00 253h15M1202.00 246h15M1202.00 239h15M1202.00 232h15M1202.00 225h15M1202.00 218h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1213.00 205.25v-12"/><circle class="spark" cx="1213.00" cy="193.25" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-24" data-count="44" data-merges="32"><title>2026-11-24 · 44 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1223.00 364h21v-126.85h-21Z"/>
+                <path fill="#69482f" d="M1244.00 364l8 -13v-126.85l-8 13Z"/>
+                <path fill="#ffdc65" d="M1231.00 224.15h21l-8 13h-21Z"/></g>
+<path d="M1226.00 358h15M1226.00 351h15M1226.00 344h15M1226.00 337h15M1226.00 330h15M1226.00 323h15M1226.00 316h15M1226.00 309h15M1226.00 302h15M1226.00 295h15M1226.00 288h15M1226.00 281h15M1226.00 274h15M1226.00 267h15M1226.00 260h15M1226.00 253h15M1226.00 246h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1237.00 230.15v-12"/><circle class="spark" cx="1237.00" cy="218.15" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-01" data-count="11" data-merges="3"><title>2026-12-01 · 11 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1247.00 364h21v-82.8h-21Z"/>
+                <path fill="#155563" d="M1268.00 364l8 -13v-82.8l-8 13Z"/>
+                <path fill="#8af5dc" d="M1255.00 268.2h21l-8 13h-21Z"/></g>
+<path d="M1250.00 358h15M1250.00 351h15M1250.00 344h15M1250.00 337h15M1250.00 330h15M1250.00 323h15M1250.00 316h15M1250.00 309h15M1250.00 302h15M1250.00 295h15M1250.00 288h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1261.00 274.2v-12"/><circle class="spark" cx="1261.00" cy="262.2" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-08" data-count="4" data-merges="2"><title>2026-12-08 · 4 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1271.00 364h21v-53.63h-21Z"/>
+                <path fill="#225374" d="M1292.00 364l8 -13v-53.63l-8 13Z"/>
+                <path fill="#96cfee" d="M1279.00 297.37h21l-8 13h-21Z"/></g>
+<path d="M1274.00 358h15M1274.00 351h15M1274.00 344h15M1274.00 337h15M1274.00 330h15M1274.00 323h15M1274.00 316h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1285.00 303.37v-12"/><circle class="spark" cx="1285.00" cy="291.37" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-15" data-count="11" data-merges="1"><title>2026-12-15 · 11 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1295.00 364h21v-82.8h-21Z"/>
+                <path fill="#155563" d="M1316.00 364l8 -13v-82.8l-8 13Z"/>
+                <path fill="#8af5dc" d="M1303.00 268.2h21l-8 13h-21Z"/></g>
+<path d="M1298.00 358h15M1298.00 351h15M1298.00 344h15M1298.00 337h15M1298.00 330h15M1298.00 323h15M1298.00 316h15M1298.00 309h15M1298.00 302h15M1298.00 295h15M1298.00 288h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1309.00 274.2v-12"/><circle class="spark" cx="1309.00" cy="262.2" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-22" data-count="6" data-merges="5"><title>2026-12-22 · 6 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1319.00 364h21v-64.84h-21Z"/>
+                <path fill="#155563" d="M1340.00 364l8 -13v-64.84l-8 13Z"/>
+                <path fill="#8af5dc" d="M1327.00 286.15999999999997h21l-8 13h-21Z"/></g>
+<path d="M1322.00 358h15M1322.00 351h15M1322.00 344h15M1322.00 337h15M1322.00 330h15M1322.00 323h15M1322.00 316h15M1322.00 309h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1333.00 292.15999999999997v-12"/><circle class="spark" cx="1333.00" cy="280.15999999999997" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-29" data-count="1" data-merges="1"><title>2026-12-29 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1343.00 364h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M1364.00 364l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M1351.00 327.9h21l-8 13h-21Z"/></g>
+<path d="M1346.00 358h15M1346.00 351h15M1346.00 344h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1357.00 333.9v-12"/><circle class="spark" cx="1357.00" cy="321.9" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2025-12-31" data-count="0" data-merges="0"><title>2025-12-31 · 0 contributions</title>
+<path d="M93.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-07" data-count="0" data-merges="0"><title>2026-01-07 · 0 contributions</title>
+<path d="M117.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-14" data-count="0" data-merges="0"><title>2026-01-14 · 0 contributions</title>
+<path d="M141.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-21" data-count="0" data-merges="0"><title>2026-01-21 · 0 contributions</title>
+<path d="M165.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-28" data-count="0" data-merges="0"><title>2026-01-28 · 0 contributions</title>
+<path d="M189.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-04" data-count="0" data-merges="0"><title>2026-02-04 · 0 contributions</title>
+<path d="M213.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-11" data-count="0" data-merges="0"><title>2026-02-11 · 0 contributions</title>
+<path d="M237.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-18" data-count="0" data-merges="0"><title>2026-02-18 · 0 contributions</title>
+<path d="M261.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-25" data-count="0" data-merges="0"><title>2026-02-25 · 0 contributions</title>
+<path d="M285.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-04" data-count="1" data-merges="0"><title>2026-03-04 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M301.00 380h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M322.00 380l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M309.00 343.9h21l-8 13h-21Z"/></g>
+<path d="M304.00 374h15M304.00 367h15M304.00 360h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-03-11" data-count="0" data-merges="0"><title>2026-03-11 · 0 contributions</title>
+<path d="M333.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-18" data-count="0" data-merges="0"><title>2026-03-18 · 0 contributions</title>
+<path d="M357.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-25" data-count="6" data-merges="0"><title>2026-03-25 · 6 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M373.00 380h21v-64.84h-21Z"/>
+                <path fill="#155563" d="M394.00 380l8 -13v-64.84l-8 13Z"/>
+                <path fill="#8af5dc" d="M381.00 302.15999999999997h21l-8 13h-21Z"/></g>
+<path d="M376.00 374h15M376.00 367h15M376.00 360h15M376.00 353h15M376.00 346h15M376.00 339h15M376.00 332h15M376.00 325h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-01" data-count="1" data-merges="0"><title>2026-04-01 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M397.00 380h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M418.00 380l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M405.00 343.9h21l-8 13h-21Z"/></g>
+<path d="M400.00 374h15M400.00 367h15M400.00 360h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-08" data-count="2" data-merges="0"><title>2026-04-08 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M421.00 380h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M442.00 380l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M429.00 330.39h21l-8 13h-21Z"/></g>
+<path d="M424.00 374h15M424.00 367h15M424.00 360h15M424.00 353h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-15" data-count="0" data-merges="0"><title>2026-04-15 · 0 contributions</title>
+<path d="M453.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-22" data-count="0" data-merges="0"><title>2026-04-22 · 0 contributions</title>
+<path d="M477.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-29" data-count="1" data-merges="0"><title>2026-04-29 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M493.00 380h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M514.00 380l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M501.00 343.9h21l-8 13h-21Z"/></g>
+<path d="M496.00 374h15M496.00 367h15M496.00 360h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-05-06" data-count="0" data-merges="0"><title>2026-05-06 · 0 contributions</title>
+<path d="M525.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-13" data-count="0" data-merges="0"><title>2026-05-13 · 0 contributions</title>
+<path d="M549.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-20" data-count="0" data-merges="0"><title>2026-05-20 · 0 contributions</title>
+<path d="M573.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-27" data-count="0" data-merges="0"><title>2026-05-27 · 0 contributions</title>
+<path d="M597.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-03" data-count="0" data-merges="0"><title>2026-06-03 · 0 contributions</title>
+<path d="M621.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-10" data-count="0" data-merges="0"><title>2026-06-10 · 0 contributions</title>
+<path d="M645.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-17" data-count="0" data-merges="0"><title>2026-06-17 · 0 contributions</title>
+<path d="M669.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-24" data-count="0" data-merges="0"><title>2026-06-24 · 0 contributions</title>
+<path d="M693.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-01" data-count="0" data-merges="0"><title>2026-07-01 · 0 contributions</title>
+<path d="M717.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-08" data-count="0" data-merges="0"><title>2026-07-08 · 0 contributions</title>
+<path d="M741.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-15" data-count="0" data-merges="0"><title>2026-07-15 · 0 contributions</title>
+<path d="M765.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-22" data-count="0" data-merges="0"><title>2026-07-22 · 0 contributions</title>
+<path d="M789.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-29" data-count="0" data-merges="0"><title>2026-07-29 · 0 contributions</title>
+<path d="M813.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-05" data-count="0" data-merges="0"><title>2026-08-05 · 0 contributions</title>
+<path d="M837.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-12" data-count="0" data-merges="0"><title>2026-08-12 · 0 contributions</title>
+<path d="M861.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-19" data-count="0" data-merges="0"><title>2026-08-19 · 0 contributions</title>
+<path d="M885.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-26" data-count="0" data-merges="0"><title>2026-08-26 · 0 contributions</title>
+<path d="M909.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-02" data-count="0" data-merges="0"><title>2026-09-02 · 0 contributions</title>
+<path d="M933.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-09" data-count="0" data-merges="0"><title>2026-09-09 · 0 contributions</title>
+<path d="M957.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-16" data-count="0" data-merges="0"><title>2026-09-16 · 0 contributions</title>
+<path d="M981.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-23" data-count="1" data-merges="0"><title>2026-09-23 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M997.00 380h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M1018.00 380l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M1005.00 343.9h21l-8 13h-21Z"/></g>
+<path d="M1000.00 374h15M1000.00 367h15M1000.00 360h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-09-30" data-count="0" data-merges="0"><title>2026-09-30 · 0 contributions</title>
+<path d="M1029.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-07" data-count="2" data-merges="0"><title>2026-10-07 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1045.00 380h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M1066.00 380l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M1053.00 330.39h21l-8 13h-21Z"/></g>
+<path d="M1048.00 374h15M1048.00 367h15M1048.00 360h15M1048.00 353h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-10-14" data-count="1" data-merges="0"><title>2026-10-14 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1069.00 380h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M1090.00 380l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M1077.00 343.9h21l-8 13h-21Z"/></g>
+<path d="M1072.00 374h15M1072.00 367h15M1072.00 360h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-10-21" data-count="0" data-merges="0"><title>2026-10-21 · 0 contributions</title>
+<path d="M1101.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-28" data-count="0" data-merges="0"><title>2026-10-28 · 0 contributions</title>
+<path d="M1125.00 367h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-11-04" data-count="15" data-merges="1"><title>2026-11-04 · 15 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1141.00 380h21v-92.39h-21Z"/>
+                <path fill="#155563" d="M1162.00 380l8 -13v-92.39l-8 13Z"/>
+                <path fill="#8af5dc" d="M1149.00 274.61h21l-8 13h-21Z"/></g>
+<path d="M1144.00 374h15M1144.00 367h15M1144.00 360h15M1144.00 353h15M1144.00 346h15M1144.00 339h15M1144.00 332h15M1144.00 325h15M1144.00 318h15M1144.00 311h15M1144.00 304h15M1144.00 297h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1155.00 280.61v-12"/><circle class="spark" cx="1155.00" cy="268.61" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-11" data-count="4" data-merges="0"><title>2026-11-11 · 4 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1165.00 380h21v-53.63h-21Z"/>
+                <path fill="#225374" d="M1186.00 380l8 -13v-53.63l-8 13Z"/>
+                <path fill="#96cfee" d="M1173.00 313.37h21l-8 13h-21Z"/></g>
+<path d="M1168.00 374h15M1168.00 367h15M1168.00 360h15M1168.00 353h15M1168.00 346h15M1168.00 339h15M1168.00 332h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-11-18" data-count="22" data-merges="13"><title>2026-11-18 · 22 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1189.00 380h21v-104.48h-21Z"/>
+                <path fill="#69482f" d="M1210.00 380l8 -13v-104.48l-8 13Z"/>
+                <path fill="#ffdc65" d="M1197.00 262.52h21l-8 13h-21Z"/></g>
+<path d="M1192.00 374h15M1192.00 367h15M1192.00 360h15M1192.00 353h15M1192.00 346h15M1192.00 339h15M1192.00 332h15M1192.00 325h15M1192.00 318h15M1192.00 311h15M1192.00 304h15M1192.00 297h15M1192.00 290h15M1192.00 283h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1203.00 268.52v-12"/><circle class="spark" cx="1203.00" cy="256.52" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-25" data-count="66" data-merges="9"><title>2026-11-25 · 66 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1213.00 380h21v-140.11h-21Z"/>
+                <path fill="#69482f" d="M1234.00 380l8 -13v-140.11l-8 13Z"/>
+                <path fill="#ffdc65" d="M1221.00 226.89h21l-8 13h-21Z"/></g>
+<path d="M1216.00 374h15M1216.00 367h15M1216.00 360h15M1216.00 353h15M1216.00 346h15M1216.00 339h15M1216.00 332h15M1216.00 325h15M1216.00 318h15M1216.00 311h15M1216.00 304h15M1216.00 297h15M1216.00 290h15M1216.00 283h15M1216.00 276h15M1216.00 269h15M1216.00 262h15M1216.00 255h15M1216.00 248h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1227.00 232.89v-12"/><circle class="spark" cx="1227.00" cy="220.89" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-02" data-count="16" data-merges="6"><title>2026-12-02 · 16 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1237.00 380h21v-94.41h-21Z"/>
+                <path fill="#155563" d="M1258.00 380l8 -13v-94.41l-8 13Z"/>
+                <path fill="#8af5dc" d="M1245.00 272.59000000000003h21l-8 13h-21Z"/></g>
+<path d="M1240.00 374h15M1240.00 367h15M1240.00 360h15M1240.00 353h15M1240.00 346h15M1240.00 339h15M1240.00 332h15M1240.00 325h15M1240.00 318h15M1240.00 311h15M1240.00 304h15M1240.00 297h15M1240.00 290h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1251.00 278.59000000000003v-12"/><circle class="spark" cx="1251.00" cy="266.59000000000003" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-09" data-count="0" data-merges="2"><title>2026-12-09 · 0 contributions</title>
+<path d="M1269.00 367h21l-8 13h-21Z" fill="#304862"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1275.00 373.0v-12"/><circle class="spark" cx="1275.00" cy="361.0" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-16" data-count="14" data-merges="2"><title>2026-12-16 · 14 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1285.00 380h21v-90.24h-21Z"/>
+                <path fill="#155563" d="M1306.00 380l8 -13v-90.24l-8 13Z"/>
+                <path fill="#8af5dc" d="M1293.00 276.76h21l-8 13h-21Z"/></g>
+<path d="M1288.00 374h15M1288.00 367h15M1288.00 360h15M1288.00 353h15M1288.00 346h15M1288.00 339h15M1288.00 332h15M1288.00 325h15M1288.00 318h15M1288.00 311h15M1288.00 304h15M1288.00 297h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1299.00 282.76v-12"/><circle class="spark" cx="1299.00" cy="270.76" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-23" data-count="1" data-merges="2"><title>2026-12-23 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1309.00 380h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M1330.00 380l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M1317.00 343.9h21l-8 13h-21Z"/></g>
+<path d="M1312.00 374h15M1312.00 367h15M1312.00 360h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1323.00 349.9v-12"/><circle class="spark" cx="1323.00" cy="337.9" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-01-01" data-count="0" data-merges="0"><title>2026-01-01 · 0 contributions</title>
+<path d="M83.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-08" data-count="0" data-merges="0"><title>2026-01-08 · 0 contributions</title>
+<path d="M107.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-15" data-count="0" data-merges="0"><title>2026-01-15 · 0 contributions</title>
+<path d="M131.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-22" data-count="0" data-merges="0"><title>2026-01-22 · 0 contributions</title>
+<path d="M155.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-29" data-count="0" data-merges="0"><title>2026-01-29 · 0 contributions</title>
+<path d="M179.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-05" data-count="0" data-merges="0"><title>2026-02-05 · 0 contributions</title>
+<path d="M203.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-12" data-count="4" data-merges="0"><title>2026-02-12 · 4 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M219.00 396h21v-53.63h-21Z"/>
+                <path fill="#225374" d="M240.00 396l8 -13v-53.63l-8 13Z"/>
+                <path fill="#96cfee" d="M227.00 329.37h21l-8 13h-21Z"/></g>
+<path d="M222.00 390h15M222.00 383h15M222.00 376h15M222.00 369h15M222.00 362h15M222.00 355h15M222.00 348h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-02-19" data-count="0" data-merges="0"><title>2026-02-19 · 0 contributions</title>
+<path d="M251.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-26" data-count="0" data-merges="0"><title>2026-02-26 · 0 contributions</title>
+<path d="M275.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-05" data-count="0" data-merges="0"><title>2026-03-05 · 0 contributions</title>
+<path d="M299.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-12" data-count="0" data-merges="0"><title>2026-03-12 · 0 contributions</title>
+<path d="M323.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-19" data-count="0" data-merges="0"><title>2026-03-19 · 0 contributions</title>
+<path d="M347.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-26" data-count="16" data-merges="0"><title>2026-03-26 · 16 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M363.00 396h21v-94.41h-21Z"/>
+                <path fill="#155563" d="M384.00 396l8 -13v-94.41l-8 13Z"/>
+                <path fill="#8af5dc" d="M371.00 288.59000000000003h21l-8 13h-21Z"/></g>
+<path d="M366.00 390h15M366.00 383h15M366.00 376h15M366.00 369h15M366.00 362h15M366.00 355h15M366.00 348h15M366.00 341h15M366.00 334h15M366.00 327h15M366.00 320h15M366.00 313h15M366.00 306h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-02" data-count="1" data-merges="0"><title>2026-04-02 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M387.00 396h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M408.00 396l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M395.00 359.9h21l-8 13h-21Z"/></g>
+<path d="M390.00 390h15M390.00 383h15M390.00 376h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-09" data-count="13" data-merges="0"><title>2026-04-09 · 13 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M411.00 396h21v-87.94h-21Z"/>
+                <path fill="#155563" d="M432.00 396l8 -13v-87.94l-8 13Z"/>
+                <path fill="#8af5dc" d="M419.00 295.06h21l-8 13h-21Z"/></g>
+<path d="M414.00 390h15M414.00 383h15M414.00 376h15M414.00 369h15M414.00 362h15M414.00 355h15M414.00 348h15M414.00 341h15M414.00 334h15M414.00 327h15M414.00 320h15M414.00 313h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-16" data-count="3" data-merges="0"><title>2026-04-16 · 3 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M435.00 396h21v-46.2h-21Z"/>
+                <path fill="#225374" d="M456.00 396l8 -13v-46.2l-8 13Z"/>
+                <path fill="#96cfee" d="M443.00 336.8h21l-8 13h-21Z"/></g>
+<path d="M438.00 390h15M438.00 383h15M438.00 376h15M438.00 369h15M438.00 362h15M438.00 355h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-23" data-count="0" data-merges="0"><title>2026-04-23 · 0 contributions</title>
+<path d="M467.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-30" data-count="15" data-merges="0"><title>2026-04-30 · 15 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M483.00 396h21v-92.39h-21Z"/>
+                <path fill="#155563" d="M504.00 396l8 -13v-92.39l-8 13Z"/>
+                <path fill="#8af5dc" d="M491.00 290.61h21l-8 13h-21Z"/></g>
+<path d="M486.00 390h15M486.00 383h15M486.00 376h15M486.00 369h15M486.00 362h15M486.00 355h15M486.00 348h15M486.00 341h15M486.00 334h15M486.00 327h15M486.00 320h15M486.00 313h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-05-07" data-count="0" data-merges="0"><title>2026-05-07 · 0 contributions</title>
+<path d="M515.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-14" data-count="0" data-merges="0"><title>2026-05-14 · 0 contributions</title>
+<path d="M539.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-21" data-count="0" data-merges="0"><title>2026-05-21 · 0 contributions</title>
+<path d="M563.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-28" data-count="0" data-merges="0"><title>2026-05-28 · 0 contributions</title>
+<path d="M587.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-04" data-count="0" data-merges="0"><title>2026-06-04 · 0 contributions</title>
+<path d="M611.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-11" data-count="0" data-merges="0"><title>2026-06-11 · 0 contributions</title>
+<path d="M635.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-18" data-count="0" data-merges="0"><title>2026-06-18 · 0 contributions</title>
+<path d="M659.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-25" data-count="0" data-merges="0"><title>2026-06-25 · 0 contributions</title>
+<path d="M683.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-02" data-count="0" data-merges="0"><title>2026-07-02 · 0 contributions</title>
+<path d="M707.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-09" data-count="0" data-merges="0"><title>2026-07-09 · 0 contributions</title>
+<path d="M731.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-16" data-count="0" data-merges="0"><title>2026-07-16 · 0 contributions</title>
+<path d="M755.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-23" data-count="0" data-merges="0"><title>2026-07-23 · 0 contributions</title>
+<path d="M779.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-30" data-count="0" data-merges="0"><title>2026-07-30 · 0 contributions</title>
+<path d="M803.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-06" data-count="0" data-merges="0"><title>2026-08-06 · 0 contributions</title>
+<path d="M827.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-13" data-count="0" data-merges="0"><title>2026-08-13 · 0 contributions</title>
+<path d="M851.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-20" data-count="0" data-merges="0"><title>2026-08-20 · 0 contributions</title>
+<path d="M875.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-27" data-count="0" data-merges="0"><title>2026-08-27 · 0 contributions</title>
+<path d="M899.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-03" data-count="2" data-merges="0"><title>2026-09-03 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M915.00 396h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M936.00 396l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M923.00 346.39h21l-8 13h-21Z"/></g>
+<path d="M918.00 390h15M918.00 383h15M918.00 376h15M918.00 369h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-09-10" data-count="1" data-merges="0"><title>2026-09-10 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M939.00 396h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M960.00 396l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M947.00 359.9h21l-8 13h-21Z"/></g>
+<path d="M942.00 390h15M942.00 383h15M942.00 376h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-09-17" data-count="0" data-merges="0"><title>2026-09-17 · 0 contributions</title>
+<path d="M971.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-24" data-count="0" data-merges="0"><title>2026-09-24 · 0 contributions</title>
+<path d="M995.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-01" data-count="0" data-merges="0"><title>2026-10-01 · 0 contributions</title>
+<path d="M1019.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-08" data-count="0" data-merges="0"><title>2026-10-08 · 0 contributions</title>
+<path d="M1043.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-15" data-count="2" data-merges="0"><title>2026-10-15 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1059.00 396h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M1080.00 396l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M1067.00 346.39h21l-8 13h-21Z"/></g>
+<path d="M1062.00 390h15M1062.00 383h15M1062.00 376h15M1062.00 369h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-10-22" data-count="0" data-merges="0"><title>2026-10-22 · 0 contributions</title>
+<path d="M1091.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-29" data-count="0" data-merges="0"><title>2026-10-29 · 0 contributions</title>
+<path d="M1115.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-11-05" data-count="0" data-merges="0"><title>2026-11-05 · 0 contributions</title>
+<path d="M1139.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-11-12" data-count="9" data-merges="0"><title>2026-11-12 · 9 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1155.00 396h21v-76.73h-21Z"/>
+                <path fill="#155563" d="M1176.00 396l8 -13v-76.73l-8 13Z"/>
+                <path fill="#8af5dc" d="M1163.00 306.27h21l-8 13h-21Z"/></g>
+<path d="M1158.00 390h15M1158.00 383h15M1158.00 376h15M1158.00 369h15M1158.00 362h15M1158.00 355h15M1158.00 348h15M1158.00 341h15M1158.00 334h15M1158.00 327h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-11-19" data-count="54" data-merges="25"><title>2026-11-19 · 54 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1179.00 396h21v-133.54h-21Z"/>
+                <path fill="#69482f" d="M1200.00 396l8 -13v-133.54l-8 13Z"/>
+                <path fill="#ffdc65" d="M1187.00 249.46h21l-8 13h-21Z"/></g>
+<path d="M1182.00 390h15M1182.00 383h15M1182.00 376h15M1182.00 369h15M1182.00 362h15M1182.00 355h15M1182.00 348h15M1182.00 341h15M1182.00 334h15M1182.00 327h15M1182.00 320h15M1182.00 313h15M1182.00 306h15M1182.00 299h15M1182.00 292h15M1182.00 285h15M1182.00 278h15M1182.00 271h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1193.00 255.46v-12"/><circle class="spark" cx="1193.00" cy="243.46" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-26" data-count="36" data-merges="10"><title>2026-11-26 · 36 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1203.00 396h21v-120.33h-21Z"/>
+                <path fill="#69482f" d="M1224.00 396l8 -13v-120.33l-8 13Z"/>
+                <path fill="#ffdc65" d="M1211.00 262.67h21l-8 13h-21Z"/></g>
+<path d="M1206.00 390h15M1206.00 383h15M1206.00 376h15M1206.00 369h15M1206.00 362h15M1206.00 355h15M1206.00 348h15M1206.00 341h15M1206.00 334h15M1206.00 327h15M1206.00 320h15M1206.00 313h15M1206.00 306h15M1206.00 299h15M1206.00 292h15M1206.00 285h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1217.00 268.67v-12"/><circle class="spark" cx="1217.00" cy="256.67" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-03" data-count="1" data-merges="1"><title>2026-12-03 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1227.00 396h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M1248.00 396l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M1235.00 359.9h21l-8 13h-21Z"/></g>
+<path d="M1230.00 390h15M1230.00 383h15M1230.00 376h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1241.00 365.9v-12"/><circle class="spark" cx="1241.00" cy="353.9" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-10" data-count="11" data-merges="1"><title>2026-12-10 · 11 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1251.00 396h21v-82.8h-21Z"/>
+                <path fill="#155563" d="M1272.00 396l8 -13v-82.8l-8 13Z"/>
+                <path fill="#8af5dc" d="M1259.00 300.2h21l-8 13h-21Z"/></g>
+<path d="M1254.00 390h15M1254.00 383h15M1254.00 376h15M1254.00 369h15M1254.00 362h15M1254.00 355h15M1254.00 348h15M1254.00 341h15M1254.00 334h15M1254.00 327h15M1254.00 320h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1265.00 306.2v-12"/><circle class="spark" cx="1265.00" cy="294.2" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-17" data-count="14" data-merges="1"><title>2026-12-17 · 14 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1275.00 396h21v-90.24h-21Z"/>
+                <path fill="#155563" d="M1296.00 396l8 -13v-90.24l-8 13Z"/>
+                <path fill="#8af5dc" d="M1283.00 292.76h21l-8 13h-21Z"/></g>
+<path d="M1278.00 390h15M1278.00 383h15M1278.00 376h15M1278.00 369h15M1278.00 362h15M1278.00 355h15M1278.00 348h15M1278.00 341h15M1278.00 334h15M1278.00 327h15M1278.00 320h15M1278.00 313h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1289.00 298.76v-12"/><circle class="spark" cx="1289.00" cy="286.76" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-24" data-count="0" data-merges="0"><title>2026-12-24 · 0 contributions</title>
+<path d="M1307.00 383h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-02" data-count="0" data-merges="0"><title>2026-01-02 · 0 contributions</title>
+<path d="M73.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-09" data-count="0" data-merges="0"><title>2026-01-09 · 0 contributions</title>
+<path d="M97.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-16" data-count="0" data-merges="0"><title>2026-01-16 · 0 contributions</title>
+<path d="M121.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-23" data-count="0" data-merges="0"><title>2026-01-23 · 0 contributions</title>
+<path d="M145.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-30" data-count="0" data-merges="0"><title>2026-01-30 · 0 contributions</title>
+<path d="M169.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-06" data-count="0" data-merges="0"><title>2026-02-06 · 0 contributions</title>
+<path d="M193.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-13" data-count="3" data-merges="0"><title>2026-02-13 · 3 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M209.00 412h21v-46.2h-21Z"/>
+                <path fill="#225374" d="M230.00 412l8 -13v-46.2l-8 13Z"/>
+                <path fill="#96cfee" d="M217.00 352.8h21l-8 13h-21Z"/></g>
+<path d="M212.00 406h15M212.00 399h15M212.00 392h15M212.00 385h15M212.00 378h15M212.00 371h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-02-20" data-count="0" data-merges="0"><title>2026-02-20 · 0 contributions</title>
+<path d="M241.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-27" data-count="0" data-merges="0"><title>2026-02-27 · 0 contributions</title>
+<path d="M265.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-06" data-count="0" data-merges="0"><title>2026-03-06 · 0 contributions</title>
+<path d="M289.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-13" data-count="0" data-merges="0"><title>2026-03-13 · 0 contributions</title>
+<path d="M313.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-20" data-count="0" data-merges="0"><title>2026-03-20 · 0 contributions</title>
+<path d="M337.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-27" data-count="5" data-merges="0"><title>2026-03-27 · 5 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M353.00 412h21v-59.71h-21Z"/>
+                <path fill="#155563" d="M374.00 412l8 -13v-59.71l-8 13Z"/>
+                <path fill="#8af5dc" d="M361.00 339.29h21l-8 13h-21Z"/></g>
+<path d="M356.00 406h15M356.00 399h15M356.00 392h15M356.00 385h15M356.00 378h15M356.00 371h15M356.00 364h15M356.00 357h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-03" data-count="0" data-merges="0"><title>2026-04-03 · 0 contributions</title>
+<path d="M385.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-10" data-count="17" data-merges="0"><title>2026-04-10 · 17 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M401.00 412h21v-96.32h-21Z"/>
+                <path fill="#155563" d="M422.00 412l8 -13v-96.32l-8 13Z"/>
+                <path fill="#8af5dc" d="M409.00 302.68h21l-8 13h-21Z"/></g>
+<path d="M404.00 406h15M404.00 399h15M404.00 392h15M404.00 385h15M404.00 378h15M404.00 371h15M404.00 364h15M404.00 357h15M404.00 350h15M404.00 343h15M404.00 336h15M404.00 329h15M404.00 322h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-17" data-count="0" data-merges="0"><title>2026-04-17 · 0 contributions</title>
+<path d="M433.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-24" data-count="0" data-merges="0"><title>2026-04-24 · 0 contributions</title>
+<path d="M457.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-01" data-count="7" data-merges="0"><title>2026-05-01 · 7 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M473.00 412h21v-69.29h-21Z"/>
+                <path fill="#155563" d="M494.00 412l8 -13v-69.29l-8 13Z"/>
+                <path fill="#8af5dc" d="M481.00 329.71h21l-8 13h-21Z"/></g>
+<path d="M476.00 406h15M476.00 399h15M476.00 392h15M476.00 385h15M476.00 378h15M476.00 371h15M476.00 364h15M476.00 357h15M476.00 350h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-05-08" data-count="0" data-merges="0"><title>2026-05-08 · 0 contributions</title>
+<path d="M505.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-15" data-count="0" data-merges="0"><title>2026-05-15 · 0 contributions</title>
+<path d="M529.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-22" data-count="0" data-merges="0"><title>2026-05-22 · 0 contributions</title>
+<path d="M553.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-29" data-count="0" data-merges="0"><title>2026-05-29 · 0 contributions</title>
+<path d="M577.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-05" data-count="0" data-merges="0"><title>2026-06-05 · 0 contributions</title>
+<path d="M601.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-12" data-count="0" data-merges="0"><title>2026-06-12 · 0 contributions</title>
+<path d="M625.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-19" data-count="0" data-merges="0"><title>2026-06-19 · 0 contributions</title>
+<path d="M649.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-26" data-count="1" data-merges="0"><title>2026-06-26 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M665.00 412h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M686.00 412l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M673.00 375.9h21l-8 13h-21Z"/></g>
+<path d="M668.00 406h15M668.00 399h15M668.00 392h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-07-03" data-count="0" data-merges="0"><title>2026-07-03 · 0 contributions</title>
+<path d="M697.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-10" data-count="0" data-merges="0"><title>2026-07-10 · 0 contributions</title>
+<path d="M721.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-17" data-count="0" data-merges="0"><title>2026-07-17 · 0 contributions</title>
+<path d="M745.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-24" data-count="0" data-merges="0"><title>2026-07-24 · 0 contributions</title>
+<path d="M769.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-31" data-count="0" data-merges="0"><title>2026-07-31 · 0 contributions</title>
+<path d="M793.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-07" data-count="0" data-merges="0"><title>2026-08-07 · 0 contributions</title>
+<path d="M817.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-14" data-count="0" data-merges="0"><title>2026-08-14 · 0 contributions</title>
+<path d="M841.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-21" data-count="0" data-merges="0"><title>2026-08-21 · 0 contributions</title>
+<path d="M865.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-28" data-count="0" data-merges="0"><title>2026-08-28 · 0 contributions</title>
+<path d="M889.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-04" data-count="0" data-merges="0"><title>2026-09-04 · 0 contributions</title>
+<path d="M913.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-11" data-count="1" data-merges="0"><title>2026-09-11 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M929.00 412h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M950.00 412l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M937.00 375.9h21l-8 13h-21Z"/></g>
+<path d="M932.00 406h15M932.00 399h15M932.00 392h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-09-18" data-count="4" data-merges="1"><title>2026-09-18 · 4 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M953.00 412h21v-53.63h-21Z"/>
+                <path fill="#225374" d="M974.00 412l8 -13v-53.63l-8 13Z"/>
+                <path fill="#96cfee" d="M961.00 345.37h21l-8 13h-21Z"/></g>
+<path d="M956.00 406h15M956.00 399h15M956.00 392h15M956.00 385h15M956.00 378h15M956.00 371h15M956.00 364h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M967.00 351.37v-12"/><circle class="spark" cx="967.00" cy="339.37" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-09-25" data-count="0" data-merges="0"><title>2026-09-25 · 0 contributions</title>
+<path d="M985.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-02" data-count="0" data-merges="0"><title>2026-10-02 · 0 contributions</title>
+<path d="M1009.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-09" data-count="0" data-merges="0"><title>2026-10-09 · 0 contributions</title>
+<path d="M1033.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-16" data-count="18" data-merges="0"><title>2026-10-16 · 18 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1049.00 412h21v-98.12h-21Z"/>
+                <path fill="#155563" d="M1070.00 412l8 -13v-98.12l-8 13Z"/>
+                <path fill="#8af5dc" d="M1057.00 300.88h21l-8 13h-21Z"/></g>
+<path d="M1052.00 406h15M1052.00 399h15M1052.00 392h15M1052.00 385h15M1052.00 378h15M1052.00 371h15M1052.00 364h15M1052.00 357h15M1052.00 350h15M1052.00 343h15M1052.00 336h15M1052.00 329h15M1052.00 322h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-10-23" data-count="0" data-merges="0"><title>2026-10-23 · 0 contributions</title>
+<path d="M1081.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-30" data-count="0" data-merges="0"><title>2026-10-30 · 0 contributions</title>
+<path d="M1105.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-11-06" data-count="6" data-merges="1"><title>2026-11-06 · 6 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1121.00 412h21v-64.84h-21Z"/>
+                <path fill="#155563" d="M1142.00 412l8 -13v-64.84l-8 13Z"/>
+                <path fill="#8af5dc" d="M1129.00 334.15999999999997h21l-8 13h-21Z"/></g>
+<path d="M1124.00 406h15M1124.00 399h15M1124.00 392h15M1124.00 385h15M1124.00 378h15M1124.00 371h15M1124.00 364h15M1124.00 357h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1135.00 340.15999999999997v-12"/><circle class="spark" cx="1135.00" cy="328.15999999999997" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-13" data-count="0" data-merges="0"><title>2026-11-13 · 0 contributions</title>
+<path d="M1153.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-11-20" data-count="35" data-merges="18"><title>2026-11-20 · 35 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1169.00 412h21v-119.41h-21Z"/>
+                <path fill="#69482f" d="M1190.00 412l8 -13v-119.41l-8 13Z"/>
+                <path fill="#ffdc65" d="M1177.00 279.59000000000003h21l-8 13h-21Z"/></g>
+<path d="M1172.00 406h15M1172.00 399h15M1172.00 392h15M1172.00 385h15M1172.00 378h15M1172.00 371h15M1172.00 364h15M1172.00 357h15M1172.00 350h15M1172.00 343h15M1172.00 336h15M1172.00 329h15M1172.00 322h15M1172.00 315h15M1172.00 308h15M1172.00 301h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1183.00 285.59000000000003v-12"/><circle class="spark" cx="1183.00" cy="273.59000000000003" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-27" data-count="17" data-merges="5"><title>2026-11-27 · 17 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1193.00 412h21v-96.32h-21Z"/>
+                <path fill="#155563" d="M1214.00 412l8 -13v-96.32l-8 13Z"/>
+                <path fill="#8af5dc" d="M1201.00 302.68h21l-8 13h-21Z"/></g>
+<path d="M1196.00 406h15M1196.00 399h15M1196.00 392h15M1196.00 385h15M1196.00 378h15M1196.00 371h15M1196.00 364h15M1196.00 357h15M1196.00 350h15M1196.00 343h15M1196.00 336h15M1196.00 329h15M1196.00 322h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1207.00 308.68v-12"/><circle class="spark" cx="1207.00" cy="296.68" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-04" data-count="2" data-merges="0"><title>2026-12-04 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M1217.00 412h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M1238.00 412l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M1225.00 362.39h21l-8 13h-21Z"/></g>
+<path d="M1220.00 406h15M1220.00 399h15M1220.00 392h15M1220.00 385h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-12-11" data-count="8" data-merges="5"><title>2026-12-11 · 8 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1241.00 412h21v-73.22h-21Z"/>
+                <path fill="#155563" d="M1262.00 412l8 -13v-73.22l-8 13Z"/>
+                <path fill="#8af5dc" d="M1249.00 325.78h21l-8 13h-21Z"/></g>
+<path d="M1244.00 406h15M1244.00 399h15M1244.00 392h15M1244.00 385h15M1244.00 378h15M1244.00 371h15M1244.00 364h15M1244.00 357h15M1244.00 350h15M1244.00 343h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1255.00 331.78v-12"/><circle class="spark" cx="1255.00" cy="319.78" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-18" data-count="5" data-merges="0"><title>2026-12-18 · 5 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1265.00 412h21v-59.71h-21Z"/>
+                <path fill="#155563" d="M1286.00 412l8 -13v-59.71l-8 13Z"/>
+                <path fill="#8af5dc" d="M1273.00 339.29h21l-8 13h-21Z"/></g>
+<path d="M1268.00 406h15M1268.00 399h15M1268.00 392h15M1268.00 385h15M1268.00 378h15M1268.00 371h15M1268.00 364h15M1268.00 357h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-12-25" data-count="0" data-merges="0"><title>2026-12-25 · 0 contributions</title>
+<path d="M1297.00 399h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-03" data-count="0" data-merges="0"><title>2026-01-03 · 0 contributions</title>
+<path d="M63.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-10" data-count="0" data-merges="0"><title>2026-01-10 · 0 contributions</title>
+<path d="M87.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-17" data-count="0" data-merges="0"><title>2026-01-17 · 0 contributions</title>
+<path d="M111.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-24" data-count="0" data-merges="0"><title>2026-01-24 · 0 contributions</title>
+<path d="M135.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-01-31" data-count="2" data-merges="0"><title>2026-01-31 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M151.00 428h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M172.00 428l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M159.00 378.39h21l-8 13h-21Z"/></g>
+<path d="M154.00 422h15M154.00 415h15M154.00 408h15M154.00 401h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-02-07" data-count="2" data-merges="0"><title>2026-02-07 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M175.00 428h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M196.00 428l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M183.00 378.39h21l-8 13h-21Z"/></g>
+<path d="M178.00 422h15M178.00 415h15M178.00 408h15M178.00 401h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-02-14" data-count="3" data-merges="0"><title>2026-02-14 · 3 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M199.00 428h21v-46.2h-21Z"/>
+                <path fill="#225374" d="M220.00 428l8 -13v-46.2l-8 13Z"/>
+                <path fill="#96cfee" d="M207.00 368.8h21l-8 13h-21Z"/></g>
+<path d="M202.00 422h15M202.00 415h15M202.00 408h15M202.00 401h15M202.00 394h15M202.00 387h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-02-21" data-count="0" data-merges="0"><title>2026-02-21 · 0 contributions</title>
+<path d="M231.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-02-28" data-count="0" data-merges="0"><title>2026-02-28 · 0 contributions</title>
+<path d="M255.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-07" data-count="0" data-merges="0"><title>2026-03-07 · 0 contributions</title>
+<path d="M279.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-14" data-count="0" data-merges="0"><title>2026-03-14 · 0 contributions</title>
+<path d="M303.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-21" data-count="0" data-merges="0"><title>2026-03-21 · 0 contributions</title>
+<path d="M327.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-03-28" data-count="0" data-merges="0"><title>2026-03-28 · 0 contributions</title>
+<path d="M351.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-04-04" data-count="1" data-merges="0"><title>2026-04-04 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M367.00 428h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M388.00 428l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M375.00 391.9h21l-8 13h-21Z"/></g>
+<path d="M370.00 422h15M370.00 415h15M370.00 408h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-11" data-count="14" data-merges="0"><title>2026-04-11 · 14 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M391.00 428h21v-90.24h-21Z"/>
+                <path fill="#155563" d="M412.00 428l8 -13v-90.24l-8 13Z"/>
+                <path fill="#8af5dc" d="M399.00 324.76h21l-8 13h-21Z"/></g>
+<path d="M394.00 422h15M394.00 415h15M394.00 408h15M394.00 401h15M394.00 394h15M394.00 387h15M394.00 380h15M394.00 373h15M394.00 366h15M394.00 359h15M394.00 352h15M394.00 345h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-18" data-count="2" data-merges="0"><title>2026-04-18 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M415.00 428h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M436.00 428l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M423.00 378.39h21l-8 13h-21Z"/></g>
+<path d="M418.00 422h15M418.00 415h15M418.00 408h15M418.00 401h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-04-25" data-count="4" data-merges="0"><title>2026-04-25 · 4 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M439.00 428h21v-53.63h-21Z"/>
+                <path fill="#225374" d="M460.00 428l8 -13v-53.63l-8 13Z"/>
+                <path fill="#96cfee" d="M447.00 361.37h21l-8 13h-21Z"/></g>
+<path d="M442.00 422h15M442.00 415h15M442.00 408h15M442.00 401h15M442.00 394h15M442.00 387h15M442.00 380h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-05-02" data-count="0" data-merges="0"><title>2026-05-02 · 0 contributions</title>
+<path d="M471.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-09" data-count="1" data-merges="0"><title>2026-05-09 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M487.00 428h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M508.00 428l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M495.00 391.9h21l-8 13h-21Z"/></g>
+<path d="M490.00 422h15M490.00 415h15M490.00 408h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-05-16" data-count="0" data-merges="0"><title>2026-05-16 · 0 contributions</title>
+<path d="M519.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-23" data-count="0" data-merges="0"><title>2026-05-23 · 0 contributions</title>
+<path d="M543.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-05-30" data-count="0" data-merges="0"><title>2026-05-30 · 0 contributions</title>
+<path d="M567.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-06" data-count="0" data-merges="0"><title>2026-06-06 · 0 contributions</title>
+<path d="M591.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-13" data-count="0" data-merges="0"><title>2026-06-13 · 0 contributions</title>
+<path d="M615.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-20" data-count="0" data-merges="0"><title>2026-06-20 · 0 contributions</title>
+<path d="M639.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-06-27" data-count="1" data-merges="0"><title>2026-06-27 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M655.00 428h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M676.00 428l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M663.00 391.9h21l-8 13h-21Z"/></g>
+<path d="M658.00 422h15M658.00 415h15M658.00 408h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-07-04" data-count="10" data-merges="0"><title>2026-07-04 · 10 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M679.00 428h21v-79.91h-21Z"/>
+                <path fill="#155563" d="M700.00 428l8 -13v-79.91l-8 13Z"/>
+                <path fill="#8af5dc" d="M687.00 335.09000000000003h21l-8 13h-21Z"/></g>
+<path d="M682.00 422h15M682.00 415h15M682.00 408h15M682.00 401h15M682.00 394h15M682.00 387h15M682.00 380h15M682.00 373h15M682.00 366h15M682.00 359h15M682.00 352h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-07-11" data-count="0" data-merges="0"><title>2026-07-11 · 0 contributions</title>
+<path d="M711.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-18" data-count="0" data-merges="0"><title>2026-07-18 · 0 contributions</title>
+<path d="M735.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-07-25" data-count="0" data-merges="0"><title>2026-07-25 · 0 contributions</title>
+<path d="M759.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-01" data-count="1" data-merges="0"><title>2026-08-01 · 1 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M775.00 428h21v-23.1h-21Z"/>
+                <path fill="#225374" d="M796.00 428l8 -13v-23.1l-8 13Z"/>
+                <path fill="#96cfee" d="M783.00 391.9h21l-8 13h-21Z"/></g>
+<path d="M778.00 422h15M778.00 415h15M778.00 408h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-08-08" data-count="0" data-merges="0"><title>2026-08-08 · 0 contributions</title>
+<path d="M807.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-15" data-count="0" data-merges="0"><title>2026-08-15 · 0 contributions</title>
+<path d="M831.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-22" data-count="0" data-merges="0"><title>2026-08-22 · 0 contributions</title>
+<path d="M855.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-08-29" data-count="0" data-merges="0"><title>2026-08-29 · 0 contributions</title>
+<path d="M879.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-05" data-count="0" data-merges="0"><title>2026-09-05 · 0 contributions</title>
+<path d="M903.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-12" data-count="0" data-merges="0"><title>2026-09-12 · 0 contributions</title>
+<path d="M927.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-09-19" data-count="2" data-merges="0"><title>2026-09-19 · 2 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#3379a2" d="M943.00 428h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M964.00 428l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M951.00 378.39h21l-8 13h-21Z"/></g>
+<path d="M946.00 422h15M946.00 415h15M946.00 408h15M946.00 401h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-09-26" data-count="0" data-merges="0"><title>2026-09-26 · 0 contributions</title>
+<path d="M975.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-03" data-count="0" data-merges="0"><title>2026-10-03 · 0 contributions</title>
+<path d="M999.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-10" data-count="0" data-merges="0"><title>2026-10-10 · 0 contributions</title>
+<path d="M1023.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-10-17" data-count="7" data-merges="0"><title>2026-10-17 · 7 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1039.00 428h21v-69.29h-21Z"/>
+                <path fill="#155563" d="M1060.00 428l8 -13v-69.29l-8 13Z"/>
+                <path fill="#8af5dc" d="M1047.00 345.71h21l-8 13h-21Z"/></g>
+<path d="M1042.00 422h15M1042.00 415h15M1042.00 408h15M1042.00 401h15M1042.00 394h15M1042.00 387h15M1042.00 380h15M1042.00 373h15M1042.00 366h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-10-24" data-count="10" data-merges="2"><title>2026-10-24 · 10 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1063.00 428h21v-79.91h-21Z"/>
+                <path fill="#155563" d="M1084.00 428l8 -13v-79.91l-8 13Z"/>
+                <path fill="#8af5dc" d="M1071.00 335.09000000000003h21l-8 13h-21Z"/></g>
+<path d="M1066.00 422h15M1066.00 415h15M1066.00 408h15M1066.00 401h15M1066.00 394h15M1066.00 387h15M1066.00 380h15M1066.00 373h15M1066.00 366h15M1066.00 359h15M1066.00 352h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1077.00 341.09000000000003v-12"/><circle class="spark" cx="1077.00" cy="329.09000000000003" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-10-31" data-count="0" data-merges="0"><title>2026-10-31 · 0 contributions</title>
+<path d="M1095.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-11-07" data-count="0" data-merges="0"><title>2026-11-07 · 0 contributions</title>
+<path d="M1119.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g id="plot-2026-11-14" data-count="14" data-merges="0"><title>2026-11-14 · 14 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1135.00 428h21v-90.24h-21Z"/>
+                <path fill="#155563" d="M1156.00 428l8 -13v-90.24l-8 13Z"/>
+                <path fill="#8af5dc" d="M1143.00 324.76h21l-8 13h-21Z"/></g>
+<path d="M1138.00 422h15M1138.00 415h15M1138.00 408h15M1138.00 401h15M1138.00 394h15M1138.00 387h15M1138.00 380h15M1138.00 373h15M1138.00 366h15M1138.00 359h15M1138.00 352h15M1138.00 345h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-11-21" data-count="94" data-merges="61"><title>2026-11-21 · 94 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#a16939" d="M1159.00 428h21v-151.75h-21Z"/>
+                <path fill="#69482f" d="M1180.00 428l8 -13v-151.75l-8 13Z"/>
+                <path fill="#ffdc65" d="M1167.00 263.25h21l-8 13h-21Z"/></g>
+<path d="M1162.00 422h15M1162.00 415h15M1162.00 408h15M1162.00 401h15M1162.00 394h15M1162.00 387h15M1162.00 380h15M1162.00 373h15M1162.00 366h15M1162.00 359h15M1162.00 352h15M1162.00 345h15M1162.00 338h15M1162.00 331h15M1162.00 324h15M1162.00 317h15M1162.00 310h15M1162.00 303h15M1162.00 296h15M1162.00 289h15M1162.00 282h15" stroke="#ffdc65" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1173.00 269.25v-12"/><circle class="spark" cx="1173.00" cy="257.25" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-11-28" data-count="9" data-merges="4"><title>2026-11-28 · 9 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1183.00 428h21v-76.73h-21Z"/>
+                <path fill="#155563" d="M1204.00 428l8 -13v-76.73l-8 13Z"/>
+                <path fill="#8af5dc" d="M1191.00 338.27h21l-8 13h-21Z"/></g>
+<path d="M1186.00 422h15M1186.00 415h15M1186.00 408h15M1186.00 401h15M1186.00 394h15M1186.00 387h15M1186.00 380h15M1186.00 373h15M1186.00 366h15M1186.00 359h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1197.00 344.27v-12"/><circle class="spark" cx="1197.00" cy="332.27" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-05" data-count="6" data-merges="0"><title>2026-12-05 · 6 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1207.00 428h21v-64.84h-21Z"/>
+                <path fill="#155563" d="M1228.00 428l8 -13v-64.84l-8 13Z"/>
+                <path fill="#8af5dc" d="M1215.00 350.15999999999997h21l-8 13h-21Z"/></g>
+<path d="M1210.00 422h15M1210.00 415h15M1210.00 408h15M1210.00 401h15M1210.00 394h15M1210.00 387h15M1210.00 380h15M1210.00 373h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-12-12" data-count="19" data-merges="2"><title>2026-12-12 · 19 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1231.00 428h21v-99.83h-21Z"/>
+                <path fill="#155563" d="M1252.00 428l8 -13v-99.83l-8 13Z"/>
+                <path fill="#8af5dc" d="M1239.00 315.17h21l-8 13h-21Z"/></g>
+<path d="M1234.00 422h15M1234.00 415h15M1234.00 408h15M1234.00 401h15M1234.00 394h15M1234.00 387h15M1234.00 380h15M1234.00 373h15M1234.00 366h15M1234.00 359h15M1234.00 352h15M1234.00 345h15M1234.00 338h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1245.00 321.17v-12"/><circle class="spark" cx="1245.00" cy="309.17" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+</g>
+<g id="plot-2026-12-19" data-count="5" data-merges="0"><title>2026-12-19 · 5 contributions</title>
+<g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
+                <path fill="#187f81" d="M1255.00 428h21v-59.71h-21Z"/>
+                <path fill="#155563" d="M1276.00 428l8 -13v-59.71l-8 13Z"/>
+                <path fill="#8af5dc" d="M1263.00 355.29h21l-8 13h-21Z"/></g>
+<path d="M1258.00 422h15M1258.00 415h15M1258.00 408h15M1258.00 401h15M1258.00 394h15M1258.00 387h15M1258.00 380h15M1258.00 373h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
+</g>
+<g id="plot-2026-12-26" data-count="0" data-merges="0"><title>2026-12-26 · 0 contributions</title>
+<path d="M1287.00 415h21l-8 13h-21Z" fill="#304862"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#b8daef">
+<path stroke="#76a6c6" stroke-width="2" d="M55.00 441v9"/><text x="55.00" y="483">Jan</text>
+<path stroke="#76a6c6" stroke-width="2" d="M175.00 441v9"/><text x="175.00" y="483">Feb</text>
+<path stroke="#76a6c6" stroke-width="2" d="M271.00 441v9"/><text x="271.00" y="483">Mar</text>
+<path stroke="#76a6c6" stroke-width="2" d="M367.00 441v9"/><text x="367.00" y="483">Apr</text>
+<path stroke="#76a6c6" stroke-width="2" d="M463.00 441v9"/><text x="463.00" y="483">May</text>
+<path stroke="#76a6c6" stroke-width="2" d="M583.00 441v9"/><text x="583.00" y="483">Jun</text>
+<path stroke="#76a6c6" stroke-width="2" d="M679.00 441v9"/><text x="679.00" y="483">Jul</text>
+<path stroke="#76a6c6" stroke-width="2" d="M775.00 441v9"/><text x="775.00" y="483">Aug</text>
+<path stroke="#76a6c6" stroke-width="2" d="M895.00 441v9"/><text x="895.00" y="483">Sep</text>
+<path stroke="#76a6c6" stroke-width="2" d="M991.00 441v9"/><text x="991.00" y="483">Oct</text>
+<path stroke="#76a6c6" stroke-width="2" d="M1111.00 441v9"/><text x="1111.00" y="483">Nov</text>
+<path stroke="#76a6c6" stroke-width="2" d="M1207.00 441v9"/><text x="1207.00" y="483">Dec</text>
+</g></svg>
