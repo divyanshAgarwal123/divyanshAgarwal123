@@ -91,7 +91,7 @@ def refresh():
         (stage/'source').mkdir()
         (stage/'assets').mkdir()
         shutil.copyfile(ROOT/'assets/portrait.png',stage/'assets/portrait.png')
-        for f in ('draw.py','verify.py','motion.py','days.py','skyline.py','cover.cjs','eyes.cjs'):
+        for f in ('draw.py','verify.py','motion.py','days.py','skyline.py','garden.py','cover.cjs','eyes.cjs'):
             shutil.copyfile(ROOT/'source'/f,stage/'source'/f)
         shutil.copyfile(ROOT/'README.md',stage/'README.md')
         write_days(stage/'source/days.tsv', daily)
@@ -102,7 +102,7 @@ def refresh():
         for f in ['draw.py','verify.py']:
             subprocess.run([sys.executable,'-B',str(stage/'source'/f)],check=True,cwd=stage)
         changed=[]
-        for name in ['source/days.tsv','assets/year.svg','source/merges.tsv','source/commits.json','assets/cover.svg',
+        for name in ['source/days.tsv','assets/garden.svg','source/merges.tsv','source/commits.json','assets/cover.svg',
                      'assets/mute.svg','assets/railgate.svg','assets/claimtrail.svg','SKYLINE.md','COMMITS.md','README.md','assets/scene.json']:
             before,after=ROOT/name,stage/name
             if not before.exists() or before.read_bytes()!=after.read_bytes():

@@ -1,10 +1,10 @@
-# The Pune skyline
+# Contribution garden
 
-![GitHub contribution calendar in the shape of a city. 1,320 contributions.](assets/year.svg?v=90222ea49b4b)
+![Day to Night garden with 1,320 contributions across 119 active days](assets/garden.svg?v=7a06dd5cce41)
 
-Each week runs from Sunday at the back to Saturday at the front. Read the weeks from left to right. A flat tile means zero contributions. Taller buildings mean busier days. Pink beacons mark days when at least one of my pull requests merged in an external repository.
+Each column is a week, with Sunday at the top. Brighter squares mean more contributions. As the runner passes, active weeks sprout plants and busier weeks grow taller flowers. A gold diamond on a square marks a day when at least one of my pull requests merged in an external repository.
 
-The [profile cover](README.md) zooms in on the latest 35 days, with today on the right in mint. Both views use the daily counts on [my public GitHub calendar](https://github.com/divyanshAgarwal123). Heights use a logarithmic scale so quiet days stay visible. Merge dates use UTC and add no extra points.
+The garden and the 35-day skyline on [my profile cover](README.md) use the same [public GitHub calendar](https://github.com/divyanshAgarwal123). The skyline highlights today in mint and marks merges with pink lights. Merge dates use UTC and add no extra points.
 
 [Calendar data](source/days.tsv) · [Recent commits](COMMITS.md) · [Refresh workflow](.github/workflows/pune-skyline.yml)
 

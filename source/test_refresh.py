@@ -22,6 +22,8 @@ with TemporaryDirectory() as tmp:
         with patch.object(sync,'ROOT',root), patch.object(sync,'public_days',return_value=days), patch.object(sync,'merged',return_value=rows),patch.object(sync,'commits',return_value=log):
             return sync.refresh()
     def scene():return json.loads((root/'assets/scene.json').read_text())
+    def garden_cell(label):
+        return ElementTree.parse(root/'assets/garden.svg').find(f".//*[@data-date='{label}']")
     def content():
         return {f.relative_to(root):f.read_bytes() for f in root.rglob('*') if f.is_file()}
     run(rows[:-1])
@@ -35,7 +37,8 @@ with TemporaryDirectory() as tmp:
     label,n=daily[-1]
     taller=daily[:-1]+[(label,n+1)]
     changed=run(rows,days=taller)
-    assert {'source/days.tsv','assets/cover.svg','assets/year.svg','README.md','SKYLINE.md'}<=set(changed)
+    assert {'source/days.tsv','assets/cover.svg','assets/garden.svg','README.md','SKYLINE.md'}<=set(changed)
+    assert int(garden_cell(label).get('data-count'))==n+1
     assert scene()['contributions']==after['contributions']+1
     assert scene()['towers'][-1]['h']>after['towers'][-1]['h']
     assert scene()['towers'][:-1]==after['towers'][:-1]
@@ -48,6 +51,8 @@ with TemporaryDirectory() as tmp:
     run(rows,days=newday)
     assert [b['date'] for b in scene()['towers']]==[day for day,_ in newday[-SPAN:]]
     assert scene()['towers'][-1]['count']==0
+    assert garden_cell(daily[0][0]) is None
+    assert garden_cell(tomorrow.isoformat()).get('data-count')=='0'
     # A merge on a zero-contribution day lights the beacon without adding height.
     before=scene()
     fresh=rows+[(tomorrow.isoformat()+'T01:02:03Z','https://github.com/zz-fixture/merge/pull/42')]
@@ -56,6 +61,14 @@ with TemporaryDirectory() as tmp:
     assert scene()['towers'][-1]['h']==before['towers'][-1]['h']
     assert scene()['contributions']==before['contributions']
     assert scene()['repositories']==after['repositories']+1
+    assert garden_cell(tomorrow.isoformat()).find(".//*[@href='#gem']") is not None
+    # A backfilled contribution before the 35-day window only changes the garden.
+    run(rows)
+    past=[(daily[0][0],daily[0][1]+1),*daily[1:]]
+    changed=run(rows,days=past)
+    assert 'assets/garden.svg' in changed and 'assets/cover.svg' not in changed
+    assert garden_cell(past[0][0]).get('data-count')==str(past[0][1])
+    print('PASS: garden grows, rolls over, marks merge days and picks up historical corrections.')
     assert len(before['commits'])==len(after['commits'])
     print('PASS: daily growth, rollover, quiet day and external PR beacon without double counting.')
     samples=[dict(logs[0],repo='example-org/demo',subject='Check <color> & spacing',sha='0'*40),*logs[:-1]]

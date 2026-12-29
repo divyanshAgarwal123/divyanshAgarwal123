@@ -30,7 +30,7 @@ I study **AI & ML at SIT Pune**. I build tools to test how AI agents share data,
 - [Meshery CLI extension #42](https://github.com/meshery-extensions/mesheryctl-axi/pull/42) · Added field selection, connection filters and result counts to the CLI.
 
 <!-- YEAR -->
-<a href="SKYLINE.md"><img src="assets/year.svg?v=90222ea49b4b" width="100%" alt="1,320 contributions in the last year. One building per day, weeks from left to right. Open the daily counts."></a>
+<a href="SKYLINE.md"><img src="assets/garden.svg?v=7a06dd5cce41" width="100%" alt="Day to Night contribution garden. 1,320 contributions across 119 active days. Gold diamonds mark external PR merges. Open the daily counts."></a>
 <!-- YEAR END -->
 
 [LinkedIn](https://www.linkedin.com/in/divyansh-agarwal-875095345/) · [More projects](https://github.com/divyanshAgarwal123?tab=repositories) · [Public merges](https://github.com/search?q=author%3AdivyanshAgarwal123+is%3Apr+is%3Amerged+is%3Apublic+-user%3AdivyanshAgarwal123&type=pullrequests)

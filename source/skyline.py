@@ -1,6 +1,6 @@
-"""Two views of one calendar. Dates remain in the order shown on GitHub."""
+"""The recent cover skyline and weekly calendar layout."""
 from datetime import date
-from math import log1p, ceil
+from math import log1p
 from random import Random
 
 INK, GOLD, CORAL, MINT = '#121c30', '#ffdc65', '#ff5364', '#59efca'
@@ -76,64 +76,6 @@ def front(towers):
 
 
 def weeks(days):
-    # Pad the first partial week, if any. Sunday sits at the back of the city.
+    # Pad the first partial week, if any. Sunday is the first row of the garden.
     aligned = [None] * ((date.fromisoformat(days[0][0]).weekday()+1)%7) + list(days)
     return [aligned[i:i+7] for i in range(0,len(aligned),7)]
-
-
-def panorama(days, merges):
-    calendar = weeks(days)
-    total = sum(n for _,n in days)
-    active = sum(n>0 for _,n in days)
-    def stamp(iso):return date.fromisoformat(iso).strftime('%d %b %Y')
-    result = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" width="1440" height="520">
-    <title>{total:,} contributions over {active} active days in Pune</title>
-    <desc>Each column runs from Sunday in the back to Saturday in the front. Higher buildings show busier days. Pink lights mark merged pull requests.</desc>
-    <style>@media (prefers-reduced-motion:no-preference){{
-      .spark{{animation:signal 3.8s ease-in-out infinite}}
-      @keyframes signal{{0%,100%{{fill:{CORAL}}}50%{{fill:#ffb28c}}}}
-    }}</style>
-    <path fill="{INK}" d="M0 0H1440V520H0Z"/>
-    <circle cx="1139" cy="215" r="134" fill="#244566"/>
-    <path transform="translate(0 50)" fill="#1c3351" d="M0 195L88 181L149 204L276 148L319 175L384 159L466 196L545 161L590 172L664 135L743 178L821 174L901 139L1010 169L1096 132L1197 180L1320 157L1440 196V377H0Z"/>
-    <path transform="translate(0 50)" fill="#182942" d="M0 208L122 231L168 206L243 224L382 182L510 211L563 199L696 232L865 192L927 203L1015 196L1129 221L1211 204L1333 179L1440 229V395H0Z"/>
-    <g font-family="Arial,Helvetica,sans-serif" fill="#fffae8">
-      <text x="52" y="84" font-weight="900" font-size="62" letter-spacing="-2">{total:,} contributions</text>
-      <text x="55" y="124" font-size="26" fill="#a4c8df">{active} active days   ·   {stamp(days[0][0])} – {stamp(days[-1][0])}</text>
-      <circle cx="1157" cy="62" r="6.5" fill="{CORAL}"/><text x="1175" y="69" font-size="24" font-weight="bold">External PR merged</text>
-    </g>''']
-    def tile(x,y):
-        return f'M{x:.2f} {y}h21l-8 13h-21Z'
-    dx = 1272 / len(calendar)
-    # The front row occludes the back naturally. Draw each day as a single
-    # piece, so the painted roof and all window bands use the same height.
-    months = []
-    for j in range(7):
-        for i, week in enumerate(calendar):
-            if j>=len(week) or not week[j]:continue
-            day, n = week[j]
-            x, y = 123+dx*i-10*j, 319+16*j
-            h = round(169*elevation(n),2)
-            if day.endswith('-01') and i < len(calendar)-1:
-                months.append((i, date.fromisoformat(day).strftime('%b')))
-            result.append(f'<g id="plot-{day}" data-count="{n}" data-merges="{merges[day]}"><title>{day} · {n} contributions</title>')
-            if not n:
-                result.append(f'<path d="{tile(x,y)}" fill="#304862"/>')
-            else:
-                top, face, side = (GOLD,'#a16939','#69482f') if n>=20 else ('#8af5dc','#187f81','#155563') if n>=5 else ('#96cfee','#3379a2','#225374')
-                result.append(f'''<g stroke="{INK}" stroke-width="1.25" stroke-linejoin="round">
-                <path fill="{face}" d="M{x-8:.2f} {y+13}h21v-{h}h-21Z"/>
-                <path fill="{side}" d="M{x+13:.2f} {y+13}l8 -13v-{h}l-8 13Z"/>
-                <path fill="{top}" d="{tile(x,y-h)}"/></g>''')
-                lines = ''.join(f'M{x-5:.2f} {y+13-z}h15' for z in range(6,ceil(h)-3,7))
-                if lines:
-                    result.append(f'<path d="{lines}" stroke="{top}" stroke-width="2.7" stroke-dasharray="3 3"/>')
-            if merges[day]:
-                result.append(f'<path stroke="#ff9a91" stroke-width="1.6" d="M{x+6:.2f} {y-h+6}v-12"/><circle class="spark" cx="{x+6:.2f}" cy="{y-h-6}" r="4.1" fill="{CORAL}" stroke="{INK}" stroke-width="1.5"/>')
-            result.append('</g>')
-    result.append('<g font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#b8daef">')
-    for i,month in sorted(months):
-        x = 55+dx*i
-        result.append(f'<path stroke="#76a6c6" stroke-width="2" d="M{x:.2f} 441v9"/><text x="{x:.2f}" y="483">{month}</text>')
-    result.append('</g></svg>')
-    return '\n'.join(result)

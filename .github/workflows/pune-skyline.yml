@@ -1,8 +1,10 @@
-name: Refresh public commits and Pune skyline
+name: Refresh the contribution garden, cover and commits
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
   schedule:
-    - cron: '17,47 * * * *'
+    - cron: '24,54 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -10,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   draw:
-    if: github.repository == 'divyanshAgarwal123/divyanshAgarwal123' && github.ref_name == github.event.repository.default_branch
+    if: github.repository == 'divyanshAgarwal123/divyanshAgarwal123' && github.ref == 'refs/heads/main' && (github.event_name != 'push' || github.actor != 'github-actions[bot]')
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -24,13 +26,13 @@ jobs:
         run: python3 -B source/sync.py
       - name: Publish only changed data and graphics
         run: |
-          git add -- README.md SKYLINE.md COMMITS.md source/merges.tsv source/days.tsv source/commits.json assets/scene.json assets/{cover,year,railgate,mute,claimtrail}.svg
+          git add -- README.md SKYLINE.md COMMITS.md source/merges.tsv source/days.tsv source/commits.json assets/scene.json assets/{cover,garden,railgate,mute,claimtrail}.svg
           if git diff --cached --quiet; then
-            echo 'The public commit list and skyline are up to date.' >> "$GITHUB_STEP_SUMMARY"
+            echo 'The garden, cover and commit list are up to date.' >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public activity in the Pune skyline'
+          git commit -m 'Refresh the garden and profile activity'
           git push
           echo 'Published updated public activity and verified the artwork.' >> "$GITHUB_STEP_SUMMARY"
