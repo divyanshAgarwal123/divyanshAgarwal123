@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 520" width="1440" height="520">
-    <title>1,319 contributions over 119 active days in Pune</title>
+    <title>1,320 contributions over 119 active days in Pune</title>
     <desc>Each column runs from Sunday in the back to Saturday in the front. Higher buildings show busier days. Pink lights mark merged pull requests.</desc>
     <style>@media (prefers-reduced-motion:no-preference){
       .spark{animation:signal 3.8s ease-in-out infinite}
@@ -10,7 +10,7 @@
     <path transform="translate(0 50)" fill="#1c3351" d="M0 195L88 181L149 204L276 148L319 175L384 159L466 196L545 161L590 172L664 135L743 178L821 174L901 139L1010 169L1096 132L1197 180L1320 157L1440 196V377H0Z"/>
     <path transform="translate(0 50)" fill="#182942" d="M0 208L122 231L168 206L243 224L382 182L510 211L563 199L696 232L865 192L927 203L1015 196L1129 221L1211 204L1333 179L1440 229V395H0Z"/>
     <g font-family="Arial,Helvetica,sans-serif" fill="#fffae8">
-      <text x="52" y="84" font-weight="900" font-size="62" letter-spacing="-2">1,319 contributions</text>
+      <text x="52" y="84" font-weight="900" font-size="62" letter-spacing="-2">1,320 contributions</text>
       <text x="55" y="124" font-size="26" fill="#a4c8df">119 active days   ·   28 Dec 2025 – 29 Dec 2026</text>
       <circle cx="1157" cy="62" r="6.5" fill="#ff5364"/><text x="1175" y="69" font-size="24" font-weight="bold">External PR merged</text>
     </g>
@@ -722,13 +722,13 @@
 <path d="M1322.00 358h15M1322.00 351h15M1322.00 344h15M1322.00 337h15M1322.00 330h15M1322.00 323h15M1322.00 316h15M1322.00 309h15" stroke="#8af5dc" stroke-width="2.7" stroke-dasharray="3 3"/>
 <path stroke="#ff9a91" stroke-width="1.6" d="M1333.00 292.15999999999997v-12"/><circle class="spark" cx="1333.00" cy="280.15999999999997" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
 </g>
-<g id="plot-2026-12-29" data-count="1" data-merges="1"><title>2026-12-29 · 1 contributions</title>
+<g id="plot-2026-12-29" data-count="2" data-merges="1"><title>2026-12-29 · 2 contributions</title>
 <g stroke="#121c30" stroke-width="1.25" stroke-linejoin="round">
-                <path fill="#3379a2" d="M1343.00 364h21v-23.1h-21Z"/>
-                <path fill="#225374" d="M1364.00 364l8 -13v-23.1l-8 13Z"/>
-                <path fill="#96cfee" d="M1351.00 327.9h21l-8 13h-21Z"/></g>
-<path d="M1346.00 358h15M1346.00 351h15M1346.00 344h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
-<path stroke="#ff9a91" stroke-width="1.6" d="M1357.00 333.9v-12"/><circle class="spark" cx="1357.00" cy="321.9" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
+                <path fill="#3379a2" d="M1343.00 364h21v-36.61h-21Z"/>
+                <path fill="#225374" d="M1364.00 364l8 -13v-36.61l-8 13Z"/>
+                <path fill="#96cfee" d="M1351.00 314.39h21l-8 13h-21Z"/></g>
+<path d="M1346.00 358h15M1346.00 351h15M1346.00 344h15M1346.00 337h15" stroke="#96cfee" stroke-width="2.7" stroke-dasharray="3 3"/>
+<path stroke="#ff9a91" stroke-width="1.6" d="M1357.00 320.39v-12"/><circle class="spark" cx="1357.00" cy="308.39" r="4.1" fill="#ff5364" stroke="#121c30" stroke-width="1.5"/>
 </g>
 <g id="plot-2025-12-31" data-count="0" data-merges="0"><title>2025-12-31 · 0 contributions</title>
 <path d="M93.00 367h21l-8 13h-21Z" fill="#304862"/>
