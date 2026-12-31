@@ -1,5 +1,5 @@
 <!-- ACTIVITY -->
-<a href="COMMITS.md"><img src="assets/cover.svg?v=87d7ed4c0946" width="100%" alt="Divyansh Agarwal. Latest public commits and a Pune skyline of the last 35 days. 234 contributions, 3 today. Each tower represents a day."></a>
+<a href="COMMITS.md"><img src="assets/cover.svg?v=fcbc821bc308" width="100%" alt="Divyansh Agarwal. Latest public commits and a Pune skyline of the last 35 days. 234 contributions, 3 today. Each tower represents a day."></a>
 
 <sub>One building per day · Pink lights mark merges · <a href="SKYLINE.md">Daily counts</a> · <a href="SKYLINE.md#external-pull-requests">345 merged PRs across 37 repos</a> · <a href="COMMITS.md">Commit log</a></sub>
 <!-- END -->
