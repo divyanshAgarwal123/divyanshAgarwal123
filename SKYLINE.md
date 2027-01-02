@@ -1,6 +1,6 @@
 # Contribution garden
 
-![Day to Night garden with 1,326 contributions across 122 active days](assets/garden.svg?v=7e5544422ed8)
+![Day to Night garden with 1,326 contributions across 122 active days](assets/garden.svg?v=8a513dfc3a15)
 
 Each column is a week, with Sunday at the top. Brighter squares mean more contributions. As the runner passes, active weeks sprout plants and busier weeks grow taller flowers. A gold diamond on a square marks a day when at least one of my pull requests merged in an external repository.
 
@@ -64,7 +64,7 @@ The garden and the 35-day skyline on [my profile cover](README.md) use the same 
 | 2026-12-06 | 6 | 2 | 4 | 0 | 11 | 8 | 19 |
 | 2026-12-13 | 9 | 7 | 11 | 14 | 14 | 5 | 5 |
 | 2026-12-20 | 7 | 5 | 6 | 1 | 0 | 0 | 0 |
-| 2026-12-27 | 4 | 5 | 3 | 1 | 3 | 1 |  |
+| 2026-12-27 | 4 | 5 | 3 | 1 | 3 | 1 | 0 |
 
 </details>
 

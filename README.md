@@ -1,5 +1,5 @@
 <!-- ACTIVITY -->
-<a href="COMMITS.md"><img src="assets/cover.svg?v=ed38488291d4" width="100%" alt="Divyansh Agarwal. Latest public commits and a Pune skyline of the last 35 days. 218 contributions, 1 today. Each tower represents a day."></a>
+<a href="COMMITS.md"><img src="assets/cover.svg?v=e00025bfbade" width="100%" alt="Divyansh Agarwal. Latest public commits and a Pune skyline of the last 35 days. 209 contributions, 0 today. Each tower represents a day."></a>
 
 <sub>One building per day · Pink lights mark merges · <a href="SKYLINE.md">Daily counts</a> · <a href="SKYLINE.md#external-pull-requests">345 merged PRs across 37 repos</a> · <a href="COMMITS.md">Commit log</a></sub>
 <!-- END -->
@@ -30,7 +30,7 @@ I study **AI & ML at SIT Pune**. I build tools to test how AI agents share data,
 - [Meshery CLI extension #42](https://github.com/meshery-extensions/mesheryctl-axi/pull/42) · Added field selection, connection filters and result counts to the CLI.
 
 <!-- YEAR -->
-<a href="SKYLINE.md"><img src="assets/garden.svg?v=7e5544422ed8" width="100%" alt="Day to Night contribution garden. 1,326 contributions across 122 active days. Gold diamonds mark external PR merges. Open the daily counts."></a>
+<a href="SKYLINE.md"><img src="assets/garden.svg?v=8a513dfc3a15" width="100%" alt="Day to Night contribution garden. 1,326 contributions across 122 active days. Gold diamonds mark external PR merges. Open the daily counts."></a>
 <!-- YEAR END -->
 
 [LinkedIn](https://www.linkedin.com/in/divyansh-agarwal-875095345/) · [More projects](https://github.com/divyanshAgarwal123?tab=repositories) · [Public merges](https://github.com/search?q=author%3AdivyanshAgarwal123+is%3Apr+is%3Amerged+is%3Apublic+-user%3AdivyanshAgarwal123&type=pullrequests)
